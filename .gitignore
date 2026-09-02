@@ -1,0 +1,54 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local/internal reference materials (not for GitHub)
+reference/
+
+# Datasets and model weights
+data/
+dataset/
+datasets/
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Runtime outputs and large experiment logs
+wandb/
+runs/
+tensorboard/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~$*

@@ -1,0 +1,11 @@
+{
+  "experiment_id": "",
+  "git_commit": "",
+  "config": "",
+  "gpu": "",
+  "python": "",
+  "pytorch": "",
+  "seed": null,
+  "checkpoint": "",
+  "result_dir": ""
+}

@@ -1,0 +1,14 @@
+name: ir-basics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - numpy
+  - opencv
+  - matplotlib
+  - scikit-image
+  - tqdm
+  - pyyaml
+  - tensorboard
