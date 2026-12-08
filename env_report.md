@@ -40,7 +40,7 @@ Close and reopen PowerShell after `conda init`, then use:
 
 ```powershell
 conda activate ir-basics
-python 01_pytorch_basics/env_check.py
+python 01_PyTorch基础/env_check.py
 ```
 
 The portable, intent-level dependency specification is stored in `environment.yml`. It intentionally omits the machine-specific Conda prefix.
@@ -67,7 +67,7 @@ All listed libraries imported successfully in the `ir-basics` environment.
 Command:
 
 ```powershell
-conda run -n ir-basics python 01_pytorch_basics/env_check.py
+conda run -n ir-basics python 01_PyTorch基础/env_check.py
 ```
 
 Observed result:

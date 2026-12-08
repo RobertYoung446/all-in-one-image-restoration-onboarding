@@ -1,0 +1,39 @@
+
+========================================================================
+1. nn.Module、__init__ 与 forward
+直觉：__init__ 注册模型层，forward 描述输入经过这些层后如何得到输出。
+输入 shape: (4, 1)
+线性回归输出 shape: (4, 1)
+调用 model(x) 会自动执行 forward，并保留 nn.Module 的完整机制。
+
+========================================================================
+2. 两层 MLP 与非线性激活
+直觉：两层 Linear 之间加入 ReLU，模型才不只是两个线性变换的合并。
+MLP 输入 shape: (4, 1)
+MLP 输出 shape: (4, 1)
+MLP 结构:
+TwoLayerMLP(
+  (layers): Sequential(
+    (0): Linear(in_features=1, out_features=8, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=8, out_features=1, bias=True)
+  )
+)
+
+========================================================================
+3. Conv2d 与图像张量
+直觉：Conv2d 接收 BCHW 图像；padding=1 让 3×3 卷积保持空间尺寸不变。
+卷积输入 BCHW shape: (2, 3, 16, 16)
+卷积输出 BCHW shape: (2, 3, 16, 16)
+
+========================================================================
+4. parameters 与 named_parameters
+直觉：模型参数是需要通过梯度学习的权重和偏置，优化器会持有这些参数。
+layers.0.weight: shape=(8, 1), requires_grad=True, 元素数=8
+layers.0.bias: shape=(8,), requires_grad=True, 元素数=8
+layers.2.weight: shape=(1, 8), requires_grad=True, 元素数=8
+layers.2.bias: shape=(1,), requires_grad=True, 元素数=1
+MLP 参数张量数量: 4
+MLP 可学习标量总数: 25
+
+nn.Module 基础检查：PASS

@@ -28,7 +28,7 @@ Thumbs.db
 *.pfx
 
 # Local/internal reference materials (not for GitHub)
-reference/
+参考资料/
 
 # Datasets and model weights
 data/
@@ -52,3 +52,25 @@ tensorboard/
 *.temp
 *.bak
 ~$*
+
+# 中文实验数据、跨盘目录联接与第三方源码
+04_PromptIR实验/官方源码/
+实验数据/
+模型权重/
+本地环境/
+Anaconda环境/
+05_实验结果/本机两万步模型测试/
+05_实验结果/论文指标复现/
+
+# 大体积打包件、浮点数组、中间训练步数过程图与数MB级逐文件哈希清单
+*.zip
+*.npy
+05_实验结果/图片/*
+!05_实验结果/图片/汇总/
+04_PromptIR实验/正式数据清单检查.json
+05_实验结果/配置/*数据清单.json
+**/实际数据清单.json
+05_实验结果/记录/*/分段记录/
+05_实验结果/记录/*_179*/
+05_实验结果/记录/2026年10月25日_综合汇报核验/*.png
+

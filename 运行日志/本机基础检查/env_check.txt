@@ -1,0 +1,15 @@
+OS: Windows-10-10.0.26200-SP0
+Python: 3.10.21
+PyTorch: 2.12.0
+OpenCV: 5.0.0
+NumPy: 2.2.6
+Selected device: cpu
+CUDA available: False
+CUDA runtime: not available (expected for this local AMD-only device)
+Input tensor (shape=(2, 3), dtype=torch.float32):
+tensor([[0., 1., 2.],
+        [3., 4., 5.]])
+Matrix product (shape=(2, 2)):
+tensor([[ 5., 14.],
+        [14., 50.]])
+Environment check: PASS

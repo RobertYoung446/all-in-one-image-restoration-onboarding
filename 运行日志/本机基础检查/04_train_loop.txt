@@ -1,0 +1,15 @@
+最小训练循环：optimizer.zero_grad → forward → loss → backward → step
+device=cpu, x shape=(64, 1), target shape=(64, 1)
+初始 loss: 3.112034
+epoch=  1, loss=3.11203432
+epoch= 10, loss=0.86255467
+epoch= 50, loss=0.00288301
+epoch=100, loss=0.00000232
+epoch=150, loss=0.00000000
+最终 loss: 0.00000000
+学到的关系: y = 2.9999x + 0.5000
+model.training=False
+评估输出 requires_grad=False
+说明：eval() 切换层的行为；no_grad() 停止记录梯度，二者职责不同。
+
+最小训练循环检查：PASS
