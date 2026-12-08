@@ -1,0 +1,13 @@
+{
+  "核查日期": "2026-10-08",
+  "仓库": "https://github.com/HUSTSYJ/DA_dahazing",
+  "仓库提供数据入口": "https://drive.google.com/drive/folders/10cP6Z-n2G0006_ppW1WxkQpNKg3mSfnj",
+  "论文": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Shao_Domain_Adaptation_for_Image_Dehazing_CVPR_2020_paper.pdf",
+  "论文位置": "4.1 Implementation Details / Datasets",
+  "作者描述": "6000张合成训练图：3000张ITS、3000张OTS",
+  "本地压缩包": "E:\\图像复原实验资源\\实验数据\\去雾训练数据.rar",
+  "压缩包图片条目数": 6000,
+  "证据层级": "作者公开数据来源与论文组成说明；未进行逐图与RESIDE原包的身份比对",
+  "结论": "不要求重新下载原始OTS或逐图身份追溯。完整使用作者6000对混合训练集时，可按作者说明覆盖3000张OTS；若只使用子集，不能自动套用完整数据包的3000张OTS数量。",
+  "现有训练限制": "本机三任务短程训练仅使用8对去雾图，尚未完成至少3000张OTS参与训练。"
+}

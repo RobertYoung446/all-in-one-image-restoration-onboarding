@@ -1,0 +1,68 @@
+{
+  "状态": "已完成",
+  "核查时间": "2026-10-08 17:44:04 北京时间",
+  "Anaconda发行版": "2026.07-1",
+  "发行版技术路径": "E:\\Anaconda3",
+  "basePython": "3.14.6",
+  "conda版本": "26.5.3",
+  "训练环境创建工具": "E:\\Anaconda3\\Scripts\\conda.exe",
+  "创建方式": "Anaconda conda create --offline --file 精确显式依赖清单；复用原兼容版本及本地归档，不是完整clone",
+  "核心conda包数": 121,
+  "环境内部名称": "promptir310",
+  "环境真实路径": "E:\\Anaconda3\\envs\\promptir310",
+  "Python真实路径": "E:\\Anaconda3\\envs\\promptir310\\python.exe",
+  "中文日常解释器入口": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\Anaconda环境\\envs\\图像复原训练\\python.exe",
+  "中文资源入口": "E:\\图像复原实验资源\\Anaconda环境\\envs\\图像复原训练\\python.exe",
+  "模型检查": {
+    "状态": "PASS",
+    "Python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:38:44) [MSC v.1944 64 bit (AMD64)]",
+    "解释器": "E:\\Anaconda3\\envs\\promptir310\\python.exe",
+    "prefix": "E:\\Anaconda3\\envs\\promptir310",
+    "PyTorch": "2.12.0",
+    "CUDA": false,
+    "模型参数量": 35592263,
+    "输入尺寸": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "输出尺寸": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "有限值": true,
+    "einops": "0.8.2",
+    "requests": "2.34.2",
+    "gdown": "6.4.1",
+    "remotezip": "0.12.6",
+    "前向及加载秒": 3.172000000002299
+  },
+  "占用实测": {
+    "扫描路径": [
+      "E:\\Anaconda3",
+      "E:\\图像复原实验资源\\Anaconda安装记录"
+    ],
+    "文件数": 292712,
+    "逻辑字节含硬链接重复": 15934431145,
+    "按文件标识去重内容字节": 9351207826,
+    "按4096字节簇估算文件分配字节": 9762988032,
+    "去重GiB": 8.708990948274732,
+    "分配估算GiB": 9.092491149902344,
+    "耗时秒": 30.88740830000097,
+    "限制": "内容/簇大小估算，不含目录/MFT开销；原环境、数据和模型权重不在统计内"
+  },
+  "默认环境保持检查": {
+    "UserPathUnchanged": true,
+    "MachinePathUnchanged": true,
+    "PythonKeysUnchanged": true
+  },
+  "官方安装包SHA256": "b545f4bd8ab3bf32d99002a0779a887668ebfe479ee32ecbf060375670d5ee09",
+  "官方签名": "Valid / Anaconda, Inc.",
+  "日志目录": "E:\\图像复原实验资源\\Anaconda安装记录",
+  "重要范围": "本记录只验证新环境安装、导入、完整预训练模型128前向；没有启动长训练。第一段A实际继续使用原Miniforge/venv解释器，新环境供后续段使用。",
+  "适配说明": "完整clone因后台helper的CONDA_SHLVL空字符串导致gdk-pixbuf postlink调用conda activate失败，已经修正为0并重取conda info成功；未证实中文prefix本身有问题。当前采用ASCII内部路径和中文Junction入口，核心环境不含非必需OpenCV/Qt/GTK GUI组件。",
+  "保留情况": "未删除/覆盖原Miniforge或venv；未改系统PATH和默认Python；未编辑冻结训练代码。"
+}

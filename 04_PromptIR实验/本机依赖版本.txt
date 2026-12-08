@@ -1,0 +1,61 @@
+absl-py @ file:///home/conda/feedstock_root/build_artifacts/absl-py_1783083173550/work
+beautifulsoup4==4.15.0
+certifi==2026.7.22
+charset-normalizer==3.5.2
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1733218098505/work
+contourpy @ file:///D:/bld/contourpy_1744743084386/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+einops==0.8.2
+filelock @ file:///home/conda/feedstock_root/build_artifacts/filelock_1788217352710/work
+fonttools @ file:///D:/bld/fonttools_1778770296989/work
+fsspec @ file:///home/conda/feedstock_root/build_artifacts/fsspec_1785325143698/work
+gdown==6.4.1
+grpcio @ file:///D:/bld/grpc-split_1781059826724/work
+idna==3.20
+imagecodecs @ file:///D:/bld/imagecodecs_1750866826618/work
+imageio @ file:///home/conda/feedstock_root/build_artifacts/imageio_1738273805233/work
+importlib_metadata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_importlib-metadata_1787943971/work
+Jinja2 @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_jinja2_1764517220/work
+kiwisolver @ file:///D:/bld/bld/rattler-build_kiwisolver_1787938453/work
+lazy-loader @ file:///home/conda/feedstock_root/build_artifacts/lazy-loader_1772817235966/work
+Markdown @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_markdown_1785479173/work
+MarkupSafe @ file:///D:/bld/markupsafe_1772444962217/work
+matplotlib==3.10.9
+mpmath @ file:///home/conda/feedstock_root/build_artifacts/mpmath_1773661943568/work
+munkres==1.1.4
+networkx @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_networkx_1731521053/work
+numpy @ file:///D:/bld/numpy_1747544591878/work/dist/numpy-2.2.6-cp310-cp310-win_amd64.whl#sha256=af66576ce916c795ffa81be9620c8138a3fda6e1713b2bf7775a630e47eca3a8
+opencv-python==5.0.0
+opencv-python-headless==5.0.0
+optree @ file:///D:/bld/optree_1787285178875/work
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1785888127/work
+pillow @ file:///D:/bld/bld/rattler-build_pillow_1764033142/work
+protobuf @ file:///D:/bld/protobuf_1773265064833/work/bazel-bin/python/dist/protobuf-6.33.5-cp310-abi3-win_amd64.whl#sha256=3396e02a0d44efe2d931833c13345e43961b21cba87680d85a3948c99cf103e1
+pybind11 @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pybind11_1786199539/work
+pybind11-global @ file:///D:/bld/bld/rattler-build_pybind11-global_1786199528/work
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1769003998/work
+PySide6==6.10.2
+PySocks==1.7.1
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+PyWavelets==1.8.0
+PyYAML @ file:///D:/bld/pyyaml_1770223256606/work
+remotezip==0.12.6
+requests==2.34.2
+scikit-image @ file:///D:/bld/scikit-image_1757196766804/work
+scipy @ file:///C:/bld/scipy-split_1739790833536/work/dist/scipy-1.15.2-cp310-cp310-win_amd64.whl#sha256=4748853a0c723cda1fa2bdead847ba7c2443bde9cec3436e3e7243cfa54b55ff
+shiboken6==6.10.2
+six @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work
+soupsieve==2.10
+sympy @ file:///home/conda/feedstock_root/build_artifacts/sympy_1771952241027/work
+tensorboard==2.20.0
+tensorboard_data_server @ file:///D:/bld/tensorboard-data-server_1764929487154/work/tensorboard_data_server-0.7.0-py3-none-any.whl#sha256=b54da0a423f6f20b8b5a49b9f0f94c5fd1135b7d8f618dbaf15e1c335a4abba8
+tifffile @ file:///home/conda/feedstock_root/build_artifacts/tifffile_1746986532758/work
+torch @ file:///C:/bld/libtorch_1781354847236/work
+torchvision @ file:///C:/bld/bld/rattler-build_torchvision_1781781837/work
+tornado @ file:///D:/bld/tornado_1786226716814/work
+tqdm @ file:///D:/bld/bld/rattler-build_tqdm_1785172567/work
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1783002732/work
+unicodedata2 @ file:///D:/bld/unicodedata2_1770908984535/work
+urllib3==2.8.0
+Werkzeug @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_werkzeug_1775160081/work
+zipp @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_zipp_1779159948/work
