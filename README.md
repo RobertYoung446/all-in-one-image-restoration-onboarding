@@ -1,66 +1,140 @@
-# All-in-One Image Restoration Onboarding
+# All-in-One Blind Image Restoration 实验与研究仓库（PromptIR）
 
-> A four-week research onboarding workspace: from PyTorch fundamentals to PromptIR reproduction and controlled ablation.
+> **北航 MC2 实验室生产实习（任务三）& 课题组阶段科研训练归档仓库**  
+> 从 PyTorch 基础、像素级防数据泄漏工程管线，到 **PromptIR（35.59M 完整参数）** 官方预训练全集复现、解码器提示注入层级受控消融、CDD-11 十一类复合退化及五任务统一复原诊断。
 
-## 1. Project Goal
+---
 
-Build a reproducible foundation for All-in-One image restoration, then progress from a minimal DnCNN denoising loop to PromptIR inference, evaluation, source tracing, and prompt-injection ablation.
+## 快速审阅入口（推荐老师优先查阅）
 
-## 2. Current Status
+- **[阶段工作总结报告（Markdown 在线完整图文版）](06_实验报告/阶段工作总结汇报/阶段工作总结报告.md)** —— 涵盖手册逐项交账、工程防泄漏方案、四大实验定量/定性分析与下一步云端 GPU 计划。
+- **[阶段工作总结报告（A4 纵向正式排版 PDF）](06_实验报告/阶段工作总结汇报/阶段工作总结报告.pdf)** —— 图文内嵌单文件，支持直接下载或打印审阅。
+- **[自训练三大实验离线交互对比看板（HTML）](06_实验报告/2026年10月25日_综合实验汇报/综合实验汇报.html)** | **[汇报讲稿与答辩问答](06_实验报告/2026年10月25日_综合实验汇报/汇报讲稿与问答.md)** | **[全量汇总指标 CSV](06_实验报告/2026年10月25日_综合实验汇报/数据与证据/综合指标汇总.csv)**
 
-| Stage | Status | Evidence |
-|---|---|---|
-| Workspace and environment | Complete | `environment.yml`, `env_report.md` |
-| PyTorch basics | Not started | `01_pytorch_basics/` |
-| DnCNN closed loop | Not started | `02_mini_dncnn/` |
-| PromptIR reproduction | Not started | `04_promptir/` |
-| Prompt-layer ablation | Not started | `05_experiments/` |
+---
 
-## 3. Roadmap
+## 1. 项目进度与指导手册完成度总览
+
+在无本地 NVIDIA CUDA 独显（仅 `AMD Ryzen 7 8845H` CPU / `28 GB` 内存）条件下，本项目完整保留上游 `PromptIR(decoder=True)` 全部 `35,592,263` 参数，完成了 **1 轮官方发布权重全集复现（`804` 次整图评价）+ 5 轮完整模型从零训练（累计 `127,059` 步、`6,542` 次整图评价）**，总计 **`7,346` 次**带 `float32` 数组与 SHA256 校验的整图测试：
+
+```mermaid
+flowchart LR
+    S1["1. 环境与防泄漏基建<br/>Anaconda 3.10 + 18,812+文件去重"] --> S2["2. 官方预训练全集复现<br/>三任务5组 804次整图评价"]
+    S2 --> S3["3. ABC提示位置受控消融<br/>3×20,000步 + 2,412次评价"]
+    S3 --> S4["4. CDD-11混合退化基线<br/>37,059步 + 11类2,200次评价"]
+    S4 --> S5["5. 五任务扩展与失败诊断<br/>30,000步 + 1,930次评价"]
+    S5 --> S6["6. 下阶段云端GPU改进<br/>去模糊频域损失/大Patch对照"]
+```
+
+| 阶段模块 | 对标要求 | 状态 | 核心实测产出与证据入口 |
+| :--- | :--- | :---: | :--- |
+| **Anaconda 环境与基础** | 使用 Anaconda 建立独立环境，掌握 PyTorch 基础 | 已完成 | `Anaconda3-2026.07-1` 独立 `promptir310` 环境；[环境记录](04_PromptIR实验/Anaconda环境完成记录.md) / [PyTorch基础](01_PyTorch基础/pytorch_basics_notes.md) |
+| **源码适配与零泄漏数据** | 下载三任务数据集并适配代码读取逻辑 | 已完成 | 7 项非侵入式兼容修复；剔除 BSD400 跨集重复 75 张及 CDD/LOL 同 GT 泄漏；[源码适配说明](04_PromptIR实验/源码与适配说明.md) / [数据清单核查](04_PromptIR实验/正式数据清单检查.md) |
+| **官方预训练指标复现** | 测试预训练模型，输出复原图并复现 PSNR/SSIM | 已完成 | `804/804` 次整图评价，去噪/去雾 PSNR 偏差 $\le 0.016\text{ dB}$；[复现汇报提纲](06_实验报告/论文指标复现汇报提纲.md) |
+| **自行训练与提示层消融** | 自行训练并修改解码器 Prompt Block 注入层级做消融 | 已完成 | A(全三层)/B(仅深层)/C(仅浅层) 各从零 `20,000` 步 + 各 `804` 次同协议测试；[ABC消融说明](06_实验报告/2026年10月25日_综合实验汇报/数据与证据/ABC说明_汇报说明.md) |
+| **CDD-11 混合退化实验** | 尝试 CDD-11 混合退化训练、推理及指标评价 | 超额完成 | 官方完整数据从零 `37,059` 步 + `2,200` 次整图评价，11/11 类均值全面提升；[CDD完成结果](06_实验报告/CDD十一类基础实验_完成结果.md) |
+| **五任务统一复原实验** | 尝试五任务设置下的训练、推理及指标评价 | 超额完成 | 纳入完整 GoPro 与 LOLv1 从零 `30,000` 步 + `1,930` 次整图评价 + 退步序列诊断；[五任务完成结果](06_实验报告/五任务基础实验_完成结果.md) |
+| **网络架构/损失改进** | （可选）修改损失函数或结构观察性能变化 | 方案就绪 | 已定位五任务去模糊感受野与频域约束短板，制定独立验证集单变量对照方案，待上云端 GPU 执行 |
+
+---
+
+## 2. 核心实验定量汇总与代表性图表
+
+> **口径严格区分**：表 2.1 为**官方发布预训练权重**复现结果；表 2.2–2.4 均为本机 CPU 有限预算下**从零随机初始化训练**（`128×128` 图块、`batch=1`、`seed=42`、最终预算权重、整图中心裁为 16 倍数 `float32` 评价）的受控实验基线，不混同于多卡大 batch 充分收敛上限。
+
+### 2.1 官方预训练模型三任务全集复现（804 次整图评价）
+
+| 任务与公开测试集 | 样本数 | 官方公开参考 PSNR / SSIM | 本机实测 PSNR / SSIM | PSNR 差值 | 协议核验说明 |
+| :--- | ---: | :---: | :---: | ---: | :--- |
+| 去噪 CBSD68 ($\sigma=15$) | 68 | 33.98 / 0.933 | **33.9768 / 0.9332** | `-0.0032 dB` | 单次 `seed(0)` 连续随机流 |
+| 去噪 CBSD68 ($\sigma=25$) | 68 | 31.31 / 0.888 | **31.3161 / 0.8887** | `+0.0061 dB` | `torchvision 0.9.1` 零误差等价 |
+| 去噪 CBSD68 ($\sigma=50$) | 68 | 28.06 / 0.799 | **28.0474 / 0.7969** | `-0.0126 dB` | `skimage 0.19.3` 零误差等价 |
+| 去雨 Rain100L | 100 | 36.37 / 0.972 | **37.4396 / 0.9786** | `+1.0696 dB` | 与上游 Issue #35 社区实测一致，原样记录 |
+| 去雾 SOTS 户外 | 500 | 30.58 / 0.974 | **30.5955 / 0.9779** | `+0.0155 dB` | 500 雾图匹配 492 清晰图 |
+
+![官方预训练模型公开参考与本机实测对比](06_实验报告/阶段工作总结汇报/配图/01_预训练论文与实测对比.png)
+
+---
+
+### 2.2 三任务从零训练与 Prompt 注入层级受控消融（A/B/C 各 20,000 步）
+
+通过置零未启用层的生成提示张量（保留交互与降维结构，维持 `35.59M` 参数与全部训练采样序列严格一致），揭示**提示层级收益依退化空间特性分化**：浅层提示（C 组，$H/2$）在去雾上较全三层提升 `+0.2448 dB`，仅留深层（B 组，$H/8$）致去雾下跌 `-1.0068 dB` 但去雨最高（`+0.1442 dB`），全三层协同（A 组）在强噪声 $\sigma=50$ 下最稳健。
+
+| 评价组（样本数） | 退化输入 PSNR / SSIM | A 全部三层 (`[1,2,3]`) | B 仅深层 (`[3]`) | C 仅浅层 (`[1]`) | 组内最高 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| CBSD68 $\sigma=15$ (68) | 24.8328 / 0.5919 | 32.4457 / 0.9022 | 32.3335 / 0.8981 | **32.4572 / 0.9027** | **C** |
+| CBSD68 $\sigma=25$ (68) | 20.5357 / 0.4175 | 29.7581 / 0.8378 | 29.6711 / 0.8344 | **29.7941 / 0.8400** | **C** |
+| CBSD68 $\sigma=50$ (68) | 15.0036 / 0.2190 | **26.1192 / 0.6945** | 26.0240 / 0.6877 | 26.0905 / 0.6940 | **A** |
+| Rain100L 去雨 (100) | 25.5234 / 0.8140 | 29.3511 / 0.8969 | **29.4953 / 0.8994** | 29.3837 / 0.8976 | **B** |
+| SOTS 户外去雾 (500) | 15.9041 / 0.8138 | 23.8321 / 0.9160 | 22.8253 / 0.9047 | **24.0769 / 0.9210** | **C** |
+
+![ABC提示层位置消融差值对比](06_实验报告/阶段工作总结汇报/配图/03_ABC提示层消融差值.png)
+
+---
+
+### 2.3 CDD-11 十一类单一与复合混合退化实验（37,059 步，2,200 次整图评价）
+
+单一全部提示模型在官方 `200` 个无重复清晰测试场景 × 11 类退化上实现 **`11/11` 类平均 PSNR 与 SSIM 全面正向提升**：等权平均 PSNR 从 `16.0019 dB` 提升至 **`22.2807 dB`（`+6.2788 dB`）**，SSIM 从 `0.6010` 提升至 **`0.7553`**；单退化“低光”增益最高（`+12.23 dB`），三重复合退化“低光+雾+雪”最困难（复原 `19.87 dB`，仍较输入提升 `+5.24 dB`）。完整 11 类明细见 [CDD_汇总指标.csv](06_实验报告/2026年10月25日_综合实验汇报/数据与证据/CDD_汇总指标.csv)。
+
+![CDD-11十一类输入与复原对比](06_实验报告/阶段工作总结汇报/配图/05_CDD十一类输入与复原.png)
+
+---
+
+### 2.4 五任务扩展基础实验与 GoPro 去模糊失败诊断（30,000 步，1,930 次整图评价）
+
+| 评价组 | 样本数 | 输入 PSNR / SSIM | 复原 PSNR / SSIM | $\Delta\text{PSNR}$ | 单图改善比例 |
+| :--- | ---: | :---: | :---: | ---: | ---: |
+| 去噪 CBSD68 $\sigma=15 / 25 / 50$ | 各 68 | 24.83 / 20.54 / 15.00 | **31.88 / 29.14 / 25.28** | `+7.05 / +8.61 / +10.28 dB` | 100.0% |
+| 去雨 Rain100L | 100 | 25.5234 / 0.8140 | **28.2526 / 0.8669** | `+2.7292 dB` | 95.0% |
+| 去雾 SOTS 户外 | 500 | 15.9041 / 0.8138 | **22.7691 / 0.9074** | `+6.8650 dB` | 99.2% |
+| **去模糊 GoPro** | 1,111 | 25.6401 / 0.7795 | **25.5181 / 0.7783** | **`-0.1221 dB`** | **62.7%** (`+0.016 dB` 中位数) |
+| 低光增强 LOLv1 | 15 | 7.7708 / 0.1912 | **20.3782 / 0.7719** | `+12.6074 dB` | 100.0% |
+
+- **失败案例序列级诊断**：GoPro 全体 `1,111` 帧中 `62.7%` 实际获得 PSNR 改善（中位数 `+0.0162 dB`），均值微降源于 `GOPR0396_11_00` 等个别大尺度剧烈运动模糊序列的集中退步（100 帧全降、均值 `-1.463 dB`），指向 `128×128` 裁剪感受野不足与纯 L1 损失缺乏高频相位约束的下一步改进方向。
+
+![GoPro逐帧与序列级退步诊断](06_实验报告/阶段工作总结汇报/配图/09_GoPro逐帧与序列诊断.png)
+
+---
+
+## 3. 仓库结构与可复现说明
 
 ```text
-PyTorch Basics
-    -> Image I/O and PSNR/SSIM
-    -> DnCNN Mini Project
-    -> Restormer / AirNet / PromptIR Paper-Code Mapping
-    -> PromptIR Reproduction
-    -> Prompt Injection Ablation
-    -> Open-world and Mixed-Degradation Questions
+AllinOne/
+├─ 00_学习笔记/                  # 本地开发 → GitHub → 云端 GPU 协同工作流规范
+├─ 01_PyTorch基础/               # Tensor、Autograd、Module、标准训练循环与环境自检脚本
+├─ 04_PromptIR实验/              # 源码三级提示数据流剖析、Anaconda 离线环境记录、零泄漏数据核查
+├─ 05_实验结果/
+│  ├─ 配置/                      # A/B/C 消融、CDD-11、五任务冻结训练配置 JSON
+│  ├─ 图片/汇总/                 # 训练损失曲线汇总
+│  └─ 记录/                      # 实验总表、各阶段机器核验 JSON 与训练/验证 CSV 日志
+├─ 06_实验报告/
+│  ├─ 阶段工作总结汇报/          # 【核心交付】阶段工作总结报告 (.md + A4 .pdf)、精选配图与汇报话术
+│  ├─ 2026年10月25日_综合实验汇报/# 自训练三组综合看板 (.html + 18页 .pdf)、高清 SVG/PNG 与全量指标证据
+│  └─ *.md                       # 各实验专项核查报告、防泄漏修复说明与当前代码快照
+├─ 运行脚本/                     # 非侵入式训练循环、同协议整图评价、GUI 控制台与自动化核验脚本
+└─ 开始这里.md                   # 本机快捷操作与进度总导航
 ```
 
-## 4. Environment
+### 常用复现与核验命令
 
-The local development environment is named `ir-basics` and uses Python 3.10 with CPU PyTorch. Exact versions and verification results are recorded in `env_report.md`.
+通过环境变量 `IR_RESOURCE_ROOT` 指向外部数据/权重目录（默认 `E:\图像复原实验资源`，Linux 云端 GPU 可无缝重定向）：
 
 ```powershell
-conda activate ir-basics
-python 01_pytorch_basics/env_check.py
+# 1. 环境与指标等价性自检
+python 01_PyTorch基础/env_check.py
+python 运行脚本/本机环境与指标检查.py
+
+# 2. 预训练模型推理或受控消融训练（支持断点安全暂停与恢复）
+python 运行脚本/本机预训练测试.py --任务 去噪 --数量 3 --裁剪 128 --线程 4
+python 运行脚本/正式分段训练.py --配置 05_实验结果/配置/正式训练_A_全部提示.json
+
+# 3. 从原始核验 CSV 重新生成并自动校验《阶段工作总结报告.pdf》
+python 运行脚本/生成阶段工作总结PDF.py
 ```
 
-## 5. Reproduction Status
+---
 
-No model result has been produced yet. Reproduction metrics will be added only after a run is traceable to a configuration, checkpoint, environment, and Git commit.
+## 4. 仓库数据策略与上游开源声明
 
-## 6. Experiment Results
-
-No completed experiments yet. Planned experiments will be registered under `05_experiments/` without fabricated placeholder metrics.
-
-## 7. Weekly Progress
-
-### Week 1
-
-- [x] Reproducible Conda and CPU PyTorch environment
-- [ ] Tensor, autograd, module, and training-loop demonstrations
-- [ ] Image I/O and PSNR/SSIM validation
-- [ ] First DnCNN smoke test
-
-## 8. Reproducibility
-
-Every formal experiment should record its experiment ID, Git commit, configuration, environment, device, seed, checkpoint, and result directory. Large datasets and checkpoints are kept outside ordinary Git history.
-
-## 9. Repository Policy / Upstream Attribution
-
-- Datasets, model weights, credentials, large logs, and local/internal reference materials are excluded from Git.
-- Third-party source code must retain its license and upstream attribution. Prefer an upstream link, fork, submodule, or a small project-owned adapter/patch over republishing a full repository.
-- Paper-reported metrics and locally reproduced metrics must always be presented separately.
-- Public visibility requires a separate security, privacy, and license review.
+- **上游代码归属**：核心网络结构基于 `PromptIR: Prompting for All-in-One Blind Image Restoration`（Vaishnav Potlapalli et al., NeurIPS 2023），官方仓库为 https://github.com/va1shn9v/PromptIR （本实验对齐上游 commit `106159ab809101f2e25b6714195cd6fa9a938d36`）。遵循开源规范，本仓库仅提交原创适配/训练/评价/核验代码、实验配置与实测报告，不直接复制分发第三方上游源码副本。
+- **大文件分离策略**：原始公开数据集（BSD400/WED/CBSD68、Rain100L、RESIDE/DA_dahazing、GoPro、LOLv1、CDD-11）、`.ckpt/.pth` 模型权重与逐图 `float32 .npy` 输出保存在外部存储目录（通过 SHA256 清单与实验记录精确关联），不混入普通 Git 历史。
