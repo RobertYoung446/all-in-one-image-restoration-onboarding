@@ -1,0 +1,20 @@
+{
+  "配置SHA256": "03b00ec6d9c039c2753e77e7218755c7e1ef2b3c65daeac76f908cd553ce221d",
+  "数据清单SHA256": "98751dc310d12f7e0c4503f5d6d3ba1ef9f195608f6cfd25045ef29076c5b950",
+  "训练脚本SHA256": "a27568904442dc9f6cc3c1ff2bc42a9c568ec59f4f5cd68eddbf9a2256970019",
+  "公共工具SHA256": "82c10b77bc3b09cbfde7a7e34697bc7324d204360702551563a14811b6a51c94",
+  "官方模型SHA256": "4eccc5fd5a7311919b30cd5f4c94ce06a13e6673eb74611ffd612a2a021b86ec",
+  "最终权重SHA256": "033497faf07034729a0c68058f509e9ceaf9babbe730497f0b76c15f2ebe07c3",
+  "模型步数": 30000,
+  "评价脚本SHA256": "d09a252c45f80470fca1e5af1d484f5f7e5d374155c037875ec2c70a3c622f86",
+  "五任务公共SHA256": "1e9bf1bbdec292d16b365a744319c26b7dbe52569cd524a94a3dc90d83d3fd33",
+  "仅启动检查": false,
+  "协议": "完整图中心裁为16倍数，不缩放不分块；RGB float32 clamp，skimage PSNR/SSIM data_range1、SSIM均匀7窗；三任务复用原冻结精确输入，GoPro标准blur，LOLv1镜像；最终权重不按测试选取",
+  "环境": {
+    "Python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:38:44) [MSC v.1944 64 bit (AMD64)]",
+    "Torch": "2.12.0",
+    "NumPy": "2.2.6",
+    "线程": 8
+  },
+  "实验身份SHA256": "14996dd3f906d2722109a5b3eb1325614c9192ed357cb53779480ddc139d6547"
+}

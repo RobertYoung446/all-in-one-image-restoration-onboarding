@@ -1,0 +1,7 @@
+{
+  "来源": "https://github.com/pytorch/vision/blob/v0.9.1/torchvision/transforms/functional.py",
+  "下载地址": "https://raw.githubusercontent.com/pytorch/vision/v0.9.1/torchvision/transforms/functional.py",
+  "GitHub_blob_SHA1": "ea5212135889b10b081996f641a0103ed8688a7b",
+  "SHA256": "1327544e84bff02b7a355b74f6527146e54c72f0d0508c6f9feb29f7aa391da9",
+  "用途": "验证官方env torchvision0.9.1 ToTensor NumPy输入路径"
+}

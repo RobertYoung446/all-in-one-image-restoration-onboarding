@@ -1,0 +1,12 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const source=fs.readFileSync(process.argv[2],'utf8');
+const elements={};for(const id of ['#exp','#metric','#metrics','#galleryFilter'])elements[id]={value:id==='#metric'?'PSNR':'全部',innerHTML:'',handlers:{},addEventListener(k,f){this.handlers[k]=f;}};
+const gallery=[{dataset:{group:'五任务'},hidden:false},{dataset:{group:'CDD'},hidden:false}];
+const over={style:{}};const slider={value:50,handlers:{},addEventListener(k,f){this.handlers[k]=f;},closest(){return {querySelector(){return over;}}}};
+const document={querySelector(s){assert(elements[s],s);return elements[s]},querySelectorAll(s){if(s==='#exp,#metric')return [elements['#exp'],elements['#metric']];if(s==='input[type=range]')return [slider];if(s==='.sample[data-group]')return gallery;throw Error(s)}};
+const ctx=vm.createContext({document});vm.runInContext(source,ctx);
+assert.equal((elements['#metrics'].innerHTML.match(/<tr>/g)||[]).length,34);
+elements['#exp'].value='五任务';elements['#metric'].value='SSIM';elements['#metric'].handlers.change();assert.equal((elements['#metrics'].innerHTML.match(/<tr>/g)||[]).length,8);assert(elements['#metrics'].innerHTML.includes('0.7783'));
+elements['#galleryFilter'].handlers.change({target:{value:'CDD'}});assert(gallery[0].hidden&&!gallery[1].hidden);
+slider.value=75;slider.handlers.input();assert.equal(over.style.clipPath,'inset(0 25% 0 0)');
+console.log(JSON.stringify({status:'PASS',tableRows:33,fiveTaskSSIMFilter:true,galleryFilter:true,imageSliderLogic:true,note:'DOM桩逻辑测试，非浏览器实际交互测试'}));

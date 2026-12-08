@@ -1,0 +1,86 @@
+{
+  "核查时间_北京时间": "2026-10-09T11:01:17.843071+08:00",
+  "结论": {
+    "精确检测对象": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\训练控制台.cmd",
+    "病毒标签": "Trojan/Veil.a",
+    "检测对象确认": "截图所示时间与火绒本机实时监控日志完全一致，隔离数据库也记录同一文件。",
+    "处置确认": "隔离数据库记录该文件，原路径当前不存在；未恢复隔离文件。",
+    "影响判断": "此次记录针对旧启动器CMD文件，记录未指向训练Python源码、数据集或模型权重；不能由此推断所有其他文件均安全。",
+    "触发原因限度": "本地记录未说明具体匹配规则。已知旧启动器使用EncodedCommand、ExecutionPolicy Bypass和WindowStyle Hidden，可能被脚本检测规则判为可疑，此因果关系尚未由杀毒软件规则证实。",
+    "真实性限度": "不能仅凭病毒名称或该启动方式断言真实木马或误报；本次未取出隔离样本分析。"
+  },
+  "旧启动器当前存在": false,
+  "数据库来源": {
+    "实时监控": "C:\\ProgramData\\Huorong\\Sysdiag\\log.db",
+    "隔离元数据": "C:\\ProgramData\\Huorong\\Sysdiag\\QuarantineEx.db"
+  },
+  "读取方法": "读取原数据库和WAL字节到临时快照，查询临时SQLite副本，并设置query_only。未修改杀毒软件原数据库、设置或排除项，未恢复隔离文件；临时快照查询后自动删除。",
+  "Windows_Defender补充": "该时间范围Get-MpThreatDetection未返回检测，Defender Operational日志1116/1117/1118/1119未返回匹配事件；主要证据为Lenovo/火绒本机记录。",
+  "原始匹配记录": {
+    "log.db": [
+      {
+        "id": 1143,
+        "fid": 1,
+        "fname": "filemon",
+        "ts": 1791514436,
+        "detail": {
+          "guid": -8431186242940425225,
+          "fid": 1,
+          "detail": {
+            "task": 2385275197728,
+            "cmdline": "C:\\WINDOWS\\system32\\cmd.exe /c C:\\Users\\ThinkBook\\Desktop\\AllinOne\\训练控制台.cmd  ",
+            "p_xpid": 11336,
+            "proc_atrstr": ":-E6--DR-0P------:-E6---R-0-O-----:",
+            "token": 1,
+            "recname": "Trojan/Veil.a",
+            "rid": "92E431A4A534B5A5",
+            "p_procname": "C:\\Windows\\explorer.exe",
+            "pathname": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\训练控制台.cmd",
+            "procname": "C:\\Windows\\System32\\cmd.exe",
+            "sha1": "0C2C4EA9FE92F13D4276430DCABC9404A458D65B",
+            "xpid": 6508,
+            "p_cmdline": "C:\\WINDOWS\\Explorer.EXE",
+            "md5": "1882e09f5c7f0c2053baaa576ad4276c",
+            "proc_sha1": "d1682ea6d9ece5c98560048d22f1af6960ead9a9",
+            "solid": 1,
+            "sha256": "601dd81ff38f49234c54abb493eb31ba19ec937d52a8692817709517ee9bf23d",
+            "scan_mask": 4,
+            "hashsig": "0xe1e8a786,0x430180ba7b43b54c",
+            "treatment": 2,
+            "result": 3,
+            "mcs": 100
+          },
+          "version": {
+            "product": "6.0.12.1",
+            "dbtime": 1791370117
+          },
+          "id": 5
+        },
+        "guid": -8431186242940425225,
+        "时间_北京时间": "2026-10-09T10:53:56+08:00"
+      }
+    ],
+    "QuarantineEx.db": [
+      {
+        "id": 1,
+        "fn": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\训练控制台.cmd",
+        "sha1": "0C2C4EA9FE92F13D4276430DCABC9404A458D65B",
+        "vn": "Trojan/Veil.a",
+        "fid": 1,
+        "ts": 1791514435,
+        "rid": 0,
+        "info": {
+          "FileInfo": {
+            "SHA1": "0C2C4EA9FE92F13D4276430DCABC9404A458D65B",
+            "ModifyTime": 134359293713531220,
+            "CreateTime": 134359293713521226,
+            "FileSize": 320,
+            "AccessTime": 134359880350832477
+          }
+        },
+        "type": 1,
+        "时间_北京时间": "2026-10-09T10:53:55+08:00"
+      }
+    ]
+  }
+}

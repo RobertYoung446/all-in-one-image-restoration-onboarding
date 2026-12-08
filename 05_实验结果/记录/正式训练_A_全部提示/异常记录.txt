@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\ThinkBook\Desktop\AllinOne\运行脚本\正式分段训练.py", line 461, in run
+    status('运行中')
+  File "C:\Users\ThinkBook\Desktop\AllinOne\运行脚本\正式分段训练.py", line 369, in status
+    atomic_json(out / '运行状态.json', record)
+  File "C:\Users\ThinkBook\Desktop\AllinOne\运行脚本\正式分段训练.py", line 41, in atomic_json
+    os.replace(temp, path)
+PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\记录\\正式训练_A_全部提示\\运行状态.json.34276.临时' -> 'C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\记录\\正式训练_A_全部提示\\运行状态.json'

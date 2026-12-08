@@ -1,0 +1,40 @@
+{
+  "类型": "Windows 保存 I/O 修复入口，学习逻辑未更改",
+  "入口文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\安全续训入口.py",
+  "入口SHA256": "6eea975df271585c2ad96efdfc0de297a32f3ae90f80bfb5e5b45d9e7e46b751",
+  "入口快照": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\记录\\正式训练_A_全部提示\\运行入口记录\\安全续训入口_1791451534004746800.py",
+  "正式训练文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\正式分段训练.py",
+  "正式训练脚本SHA256": "a27568904442dc9f6cc3c1ff2bc42a9c568ec59f4f5cd68eddbf9a2256970019",
+  "配置文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\配置\\正式训练_A_全部提示.json",
+  "配置SHA256": "ca233aaaecebbda6476a52f9c3d0dbc0fd362df7d5c55efbbc5bd4b64a07ad4d",
+  "实际解释器": "E:\\图像复原实验资源\\本地环境\\Scripts\\python.exe",
+  "实际参数列表": [
+    "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\安全续训入口.py",
+    "--配置",
+    "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\配置\\正式训练_A_全部提示.json",
+    "--截止时间",
+    "1791454996.5676494",
+    "--实验段名",
+    "第一段"
+  ],
+  "进程PID": 34332,
+  "开始Unix时间": 1791451534.0107474,
+  "替换函数": [
+    "atomic_json",
+    "atomic_checkpoint"
+  ],
+  "允许重试异常": "仅 PermissionError 且 winerror 为 5 / 32 / 33",
+  "最大替换尝试次数": 9,
+  "重试等待秒": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "累计最大等待秒": 4.55,
+  "身份说明": "断点身份继续严格校验原正式脚本、公共工具、官方模型、配置与清单。新增入口及其 I/O 补丁另行留痕，不将入口冒称为原源码。"
+}

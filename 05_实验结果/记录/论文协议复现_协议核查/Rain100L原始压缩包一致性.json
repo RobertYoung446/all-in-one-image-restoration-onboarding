@@ -1,0 +1,1409 @@
+{
+  "数据集": "Rain100L",
+  "压缩包": "E:\\图像复原实验资源\\实验数据\\去雨数据\\Rain100L.zip",
+  "压缩包SHA256": "0469017a062bc07efe9ef38f5d93220304dcd463aaddd1b0a21e2d6833327866",
+  "图像文件数": 200,
+  "字节一致数": 200,
+  "条目": [
+    {
+      "压缩包条目": "Rain100L/norain-001.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-001.png",
+      "原始SHA256": "b95088d7a6d8676a526623c79b22ccedf032558a2f5e32345573d85400ef2298",
+      "当前SHA256": "b95088d7a6d8676a526623c79b22ccedf032558a2f5e32345573d85400ef2298",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-002.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-002.png",
+      "原始SHA256": "d20de3aeb23c07eb04ff1718bde42555f6361354c253aa2422ee9cabd68845e8",
+      "当前SHA256": "d20de3aeb23c07eb04ff1718bde42555f6361354c253aa2422ee9cabd68845e8",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-003.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-003.png",
+      "原始SHA256": "c685f46f258f901b99a4d4badcd6882429630f6108bad5345b1622860a8b308f",
+      "当前SHA256": "c685f46f258f901b99a4d4badcd6882429630f6108bad5345b1622860a8b308f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-004.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-004.png",
+      "原始SHA256": "c685f46f258f901b99a4d4badcd6882429630f6108bad5345b1622860a8b308f",
+      "当前SHA256": "c685f46f258f901b99a4d4badcd6882429630f6108bad5345b1622860a8b308f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-005.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-005.png",
+      "原始SHA256": "09da2d95bf0a56b4dc5e182ff45bf28763baa42c0c7ee1ee62ec1513ea029821",
+      "当前SHA256": "09da2d95bf0a56b4dc5e182ff45bf28763baa42c0c7ee1ee62ec1513ea029821",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-006.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-006.png",
+      "原始SHA256": "f902109afb67c5202163e38382da32f62214f30e5fe2df8b620b94dc551c9efa",
+      "当前SHA256": "f902109afb67c5202163e38382da32f62214f30e5fe2df8b620b94dc551c9efa",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-007.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-007.png",
+      "原始SHA256": "c5281384b4b2d5fcea20baba7a930ff023296d693cc988af6f367624a39cd165",
+      "当前SHA256": "c5281384b4b2d5fcea20baba7a930ff023296d693cc988af6f367624a39cd165",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-008.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-008.png",
+      "原始SHA256": "c939bd0fd81266e211adcb79387ce073a012c437e4bb1bea2d64e0a7522499ae",
+      "当前SHA256": "c939bd0fd81266e211adcb79387ce073a012c437e4bb1bea2d64e0a7522499ae",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-009.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-009.png",
+      "原始SHA256": "850c574f09f771a3625fc61bfc0fee1caf74f8cfc74218b74180b50f3094672e",
+      "当前SHA256": "850c574f09f771a3625fc61bfc0fee1caf74f8cfc74218b74180b50f3094672e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-010.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-010.png",
+      "原始SHA256": "361c35932f80a1bb81948545bdc68d29b77ff127092066205b31cb5888e055e5",
+      "当前SHA256": "361c35932f80a1bb81948545bdc68d29b77ff127092066205b31cb5888e055e5",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-011.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-011.png",
+      "原始SHA256": "0bd528870616a6b57ae37a0e71498bca65e9a6e979cf4697d510010735ddce8c",
+      "当前SHA256": "0bd528870616a6b57ae37a0e71498bca65e9a6e979cf4697d510010735ddce8c",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-012.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-012.png",
+      "原始SHA256": "aa5cf3ae8a503ba7cd5b5caa75959cb0a5d9b7a205ea13a592afe5931838f2ff",
+      "当前SHA256": "aa5cf3ae8a503ba7cd5b5caa75959cb0a5d9b7a205ea13a592afe5931838f2ff",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-013.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-013.png",
+      "原始SHA256": "6aa276641e502356282928e87a5a5eff54fa61e4ad74c22769d32f576051930e",
+      "当前SHA256": "6aa276641e502356282928e87a5a5eff54fa61e4ad74c22769d32f576051930e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-014.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-014.png",
+      "原始SHA256": "d7d8b78116498896306364690e8439f8061a311ed8ff0a4beb34cf95853642be",
+      "当前SHA256": "d7d8b78116498896306364690e8439f8061a311ed8ff0a4beb34cf95853642be",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-015.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-015.png",
+      "原始SHA256": "6c0acbc6e1aeb2cb239595423f02cc61e90794866054f9ecc5a24e0622395af9",
+      "当前SHA256": "6c0acbc6e1aeb2cb239595423f02cc61e90794866054f9ecc5a24e0622395af9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-016.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-016.png",
+      "原始SHA256": "48e83fc86a6f12e3b7ca345c58562c44bf004bd13352e407b92193eaf9657189",
+      "当前SHA256": "48e83fc86a6f12e3b7ca345c58562c44bf004bd13352e407b92193eaf9657189",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-017.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-017.png",
+      "原始SHA256": "002fc771d93e6119c0f9e1bddbd2a39ca0dd7cfcc2f06b3be69bfcf94dc18379",
+      "当前SHA256": "002fc771d93e6119c0f9e1bddbd2a39ca0dd7cfcc2f06b3be69bfcf94dc18379",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-018.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-018.png",
+      "原始SHA256": "4203417f0eda7039e17f11e649de7b9c07577a380157254f93c1bf661d94479f",
+      "当前SHA256": "4203417f0eda7039e17f11e649de7b9c07577a380157254f93c1bf661d94479f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-019.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-019.png",
+      "原始SHA256": "56c7485befb4f2071c1cc93c70d6804a291f9d95c6ac4b6bc819cf2049cceb32",
+      "当前SHA256": "56c7485befb4f2071c1cc93c70d6804a291f9d95c6ac4b6bc819cf2049cceb32",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-020.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-020.png",
+      "原始SHA256": "b5b83942de33c49703a7c2cb8813e216c8ffab18b7e7fdb0a49911b61bc4410b",
+      "当前SHA256": "b5b83942de33c49703a7c2cb8813e216c8ffab18b7e7fdb0a49911b61bc4410b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-021.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-021.png",
+      "原始SHA256": "43f12664bda932ec47ba9824a9b051328343dc59f2abd340b0118e0c4e4dd486",
+      "当前SHA256": "43f12664bda932ec47ba9824a9b051328343dc59f2abd340b0118e0c4e4dd486",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-022.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-022.png",
+      "原始SHA256": "59bccc31caaf0e8c6bac20fb935680903653bb63d6760afe4f7cdaf5c6001b0d",
+      "当前SHA256": "59bccc31caaf0e8c6bac20fb935680903653bb63d6760afe4f7cdaf5c6001b0d",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-023.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-023.png",
+      "原始SHA256": "651d49c6720f09753e1e54325cc9a283ef1662e83df8ca3bf4ded3e09a7d3504",
+      "当前SHA256": "651d49c6720f09753e1e54325cc9a283ef1662e83df8ca3bf4ded3e09a7d3504",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-024.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-024.png",
+      "原始SHA256": "ccbdc00f00335d0082124c66f9eec82ee2c24e16599f6f44218072aa9682616a",
+      "当前SHA256": "ccbdc00f00335d0082124c66f9eec82ee2c24e16599f6f44218072aa9682616a",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-025.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-025.png",
+      "原始SHA256": "c81be5f9a241b2a2f0ec3920a48dfddf1ed4993b9ce94ba1a030d2adfd4fdac1",
+      "当前SHA256": "c81be5f9a241b2a2f0ec3920a48dfddf1ed4993b9ce94ba1a030d2adfd4fdac1",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-026.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-026.png",
+      "原始SHA256": "f1cd47787a9157ae9a289ce3518d824e0272806e9e8eb6e19c38e06e5a154e75",
+      "当前SHA256": "f1cd47787a9157ae9a289ce3518d824e0272806e9e8eb6e19c38e06e5a154e75",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-027.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-027.png",
+      "原始SHA256": "c158a8df507c308a122bdea259900e6ba9aefacda6fff57f05ef23d174d91921",
+      "当前SHA256": "c158a8df507c308a122bdea259900e6ba9aefacda6fff57f05ef23d174d91921",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-028.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-028.png",
+      "原始SHA256": "ef395a6eaaf23607cf41ae14f0dadb6fc35dc3a6ab839afd6bed0f4ceb6b1cc9",
+      "当前SHA256": "ef395a6eaaf23607cf41ae14f0dadb6fc35dc3a6ab839afd6bed0f4ceb6b1cc9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-029.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-029.png",
+      "原始SHA256": "611cf2fb07660c48094f11d4ff3b8377dd0ca7325f293fbb35443dfe34c48d92",
+      "当前SHA256": "611cf2fb07660c48094f11d4ff3b8377dd0ca7325f293fbb35443dfe34c48d92",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-030.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-030.png",
+      "原始SHA256": "b4a8a1b4171cf1f9f3bee781d69e48527a094d0b469a368bd12ed9ce2ad4bab7",
+      "当前SHA256": "b4a8a1b4171cf1f9f3bee781d69e48527a094d0b469a368bd12ed9ce2ad4bab7",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-031.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-031.png",
+      "原始SHA256": "3a6cf99a2fcfb4ad1a497242cf4cc4cf4c8157f2efc4370e99b31dd80d80c926",
+      "当前SHA256": "3a6cf99a2fcfb4ad1a497242cf4cc4cf4c8157f2efc4370e99b31dd80d80c926",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-032.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-032.png",
+      "原始SHA256": "e96649259eae64f88879a8f3e33b6f68ac05072ea85f68e04035fdb8747f74bf",
+      "当前SHA256": "e96649259eae64f88879a8f3e33b6f68ac05072ea85f68e04035fdb8747f74bf",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-033.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-033.png",
+      "原始SHA256": "d3bfe50540045888eec8a1189a9f729096024508dcf13affb9c20d515ce40110",
+      "当前SHA256": "d3bfe50540045888eec8a1189a9f729096024508dcf13affb9c20d515ce40110",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-034.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-034.png",
+      "原始SHA256": "1ea8aaea68db48979be3336958794bf9b733e0221c6df1d62e058cb540892210",
+      "当前SHA256": "1ea8aaea68db48979be3336958794bf9b733e0221c6df1d62e058cb540892210",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-035.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-035.png",
+      "原始SHA256": "116ca88d0c9d691fd44e7934886ce5edefb20231b45352460766ba6512526164",
+      "当前SHA256": "116ca88d0c9d691fd44e7934886ce5edefb20231b45352460766ba6512526164",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-036.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-036.png",
+      "原始SHA256": "a8c7d999183164a67f528795586845c82de8939393b5b3ea8e74df43232359df",
+      "当前SHA256": "a8c7d999183164a67f528795586845c82de8939393b5b3ea8e74df43232359df",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-037.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-037.png",
+      "原始SHA256": "ea7d2fcda35249cc103d08af2b260aa552f7abb1bd0bce255ede140abe648b2f",
+      "当前SHA256": "ea7d2fcda35249cc103d08af2b260aa552f7abb1bd0bce255ede140abe648b2f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-038.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-038.png",
+      "原始SHA256": "b65ac553857e66dc0b2f9cdcbc2bf2ef72b4cf16080ddad7bb23ce068cacc07e",
+      "当前SHA256": "b65ac553857e66dc0b2f9cdcbc2bf2ef72b4cf16080ddad7bb23ce068cacc07e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-039.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-039.png",
+      "原始SHA256": "968fcded7d9f15e178313e34ca7a282c585e1ad99010150f5b67544d0a4ac3ab",
+      "当前SHA256": "968fcded7d9f15e178313e34ca7a282c585e1ad99010150f5b67544d0a4ac3ab",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-040.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-040.png",
+      "原始SHA256": "326de06e87b0588cc665f8d2c4f9c607a9c24cbb420f1dbe852147a0343c554d",
+      "当前SHA256": "326de06e87b0588cc665f8d2c4f9c607a9c24cbb420f1dbe852147a0343c554d",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-041.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-041.png",
+      "原始SHA256": "8a02d0e60e5022c8cdc26392471f82fddb4449cdca02e9447b937c4d0ef4bd95",
+      "当前SHA256": "8a02d0e60e5022c8cdc26392471f82fddb4449cdca02e9447b937c4d0ef4bd95",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-042.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-042.png",
+      "原始SHA256": "521c8b845d73e4e1d6ca746765494aff893ad3b07a886e18003bd1d7ffc50928",
+      "当前SHA256": "521c8b845d73e4e1d6ca746765494aff893ad3b07a886e18003bd1d7ffc50928",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-043.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-043.png",
+      "原始SHA256": "6c98182c697f7c2a5c2ef6ba0d48359b5352c68251b19cdc01eb94ed160b8181",
+      "当前SHA256": "6c98182c697f7c2a5c2ef6ba0d48359b5352c68251b19cdc01eb94ed160b8181",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-044.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-044.png",
+      "原始SHA256": "030778bad0adf7e79928c8fc228890958ba30817b58f850f373b0f6c9b1ca59a",
+      "当前SHA256": "030778bad0adf7e79928c8fc228890958ba30817b58f850f373b0f6c9b1ca59a",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-045.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-045.png",
+      "原始SHA256": "a25eb75a04897cd6e7749b434d1a6f2fbeaac45ce6fef32540c439fd56730cf7",
+      "当前SHA256": "a25eb75a04897cd6e7749b434d1a6f2fbeaac45ce6fef32540c439fd56730cf7",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-046.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-046.png",
+      "原始SHA256": "a3d86738278a935f1bc97a55327733f8ca87773d76961250f61f1a423c6468f0",
+      "当前SHA256": "a3d86738278a935f1bc97a55327733f8ca87773d76961250f61f1a423c6468f0",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-047.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-047.png",
+      "原始SHA256": "dcf02b77a57bb762f7d1c3c13ee87b5dd74c5e671115ee6949c75bcae1c12490",
+      "当前SHA256": "dcf02b77a57bb762f7d1c3c13ee87b5dd74c5e671115ee6949c75bcae1c12490",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-048.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-048.png",
+      "原始SHA256": "f04d4d085740abc4ec2bdc8b3ca26adc7b836e3ed8f7f63e7b982db0e5e54ba9",
+      "当前SHA256": "f04d4d085740abc4ec2bdc8b3ca26adc7b836e3ed8f7f63e7b982db0e5e54ba9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-049.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-049.png",
+      "原始SHA256": "682113e7b3c831d78395df866d4856b1e55edc05ffa8154d14e0592545491304",
+      "当前SHA256": "682113e7b3c831d78395df866d4856b1e55edc05ffa8154d14e0592545491304",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-050.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-050.png",
+      "原始SHA256": "4a7d5fd5a10110c883f8ae9efc53504a91f8cb50157b5cafbbfe1f7c32f24d29",
+      "当前SHA256": "4a7d5fd5a10110c883f8ae9efc53504a91f8cb50157b5cafbbfe1f7c32f24d29",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-051.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-051.png",
+      "原始SHA256": "9280d735da5b222a0795b2a669bb9742885c02a8c01958b7995c9e92547400aa",
+      "当前SHA256": "9280d735da5b222a0795b2a669bb9742885c02a8c01958b7995c9e92547400aa",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-052.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-052.png",
+      "原始SHA256": "2672ed7aaf20a84f40ee56db80f9b3fb5a7951aded5ced725e6cda9a0d9e7c6a",
+      "当前SHA256": "2672ed7aaf20a84f40ee56db80f9b3fb5a7951aded5ced725e6cda9a0d9e7c6a",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-053.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-053.png",
+      "原始SHA256": "abd324d9032e8e0280e2532a1f581a56c604d5f4422699e514c1e2f2cfef3dc1",
+      "当前SHA256": "abd324d9032e8e0280e2532a1f581a56c604d5f4422699e514c1e2f2cfef3dc1",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-054.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-054.png",
+      "原始SHA256": "ec850356b794676ef4a8c170b7d64096800b07943aec4dc5383a9b0a0162e534",
+      "当前SHA256": "ec850356b794676ef4a8c170b7d64096800b07943aec4dc5383a9b0a0162e534",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-055.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-055.png",
+      "原始SHA256": "d465d86aa39b5fdfc5aa1bfe16938011aeebae3eabd0d65c372bfe66a0e04cfd",
+      "当前SHA256": "d465d86aa39b5fdfc5aa1bfe16938011aeebae3eabd0d65c372bfe66a0e04cfd",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-056.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-056.png",
+      "原始SHA256": "0b67ed95c730fb51522d2dfc9ddb0b3b3111fb44bad3680dec614d4bbda5cef1",
+      "当前SHA256": "0b67ed95c730fb51522d2dfc9ddb0b3b3111fb44bad3680dec614d4bbda5cef1",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-057.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-057.png",
+      "原始SHA256": "efd6b5dd4e78fa6c59cc3237bae5ce63a4c51fdfe942b9d48b11e8c831aeab14",
+      "当前SHA256": "efd6b5dd4e78fa6c59cc3237bae5ce63a4c51fdfe942b9d48b11e8c831aeab14",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-058.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-058.png",
+      "原始SHA256": "8f33eb322aced629d5239dc853dac0b9f9346ee2ca2416813cf7bcedd44c2b42",
+      "当前SHA256": "8f33eb322aced629d5239dc853dac0b9f9346ee2ca2416813cf7bcedd44c2b42",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-059.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-059.png",
+      "原始SHA256": "5c3d0a5f0c1e878578a11b0f3d7b261b67bdb0bbc9f99aae17fa9a6491adb561",
+      "当前SHA256": "5c3d0a5f0c1e878578a11b0f3d7b261b67bdb0bbc9f99aae17fa9a6491adb561",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-060.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-060.png",
+      "原始SHA256": "bdc844e3e9fd1b86f328c80a70193516640ce7ee91c8aab21e850a7aaea39f08",
+      "当前SHA256": "bdc844e3e9fd1b86f328c80a70193516640ce7ee91c8aab21e850a7aaea39f08",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-061.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-061.png",
+      "原始SHA256": "3604d3c7cc04920311f90e880ed96a96ac3ed4b18cc5998514897df7d8cb38d8",
+      "当前SHA256": "3604d3c7cc04920311f90e880ed96a96ac3ed4b18cc5998514897df7d8cb38d8",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-062.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-062.png",
+      "原始SHA256": "0feb92be82fc9d8daa1ccb1a95f4b7ee90008a25cba353fa0b275e520e66dd34",
+      "当前SHA256": "0feb92be82fc9d8daa1ccb1a95f4b7ee90008a25cba353fa0b275e520e66dd34",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-063.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-063.png",
+      "原始SHA256": "dbe96b730eecb99939db21132b393ac029513e9e1c859e9a5342ffc50e5e907b",
+      "当前SHA256": "dbe96b730eecb99939db21132b393ac029513e9e1c859e9a5342ffc50e5e907b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-064.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-064.png",
+      "原始SHA256": "2b3c9ddd3d5d112f5d6dfac947c0ab5464ccb57d70850bc3c50c1623b96738d8",
+      "当前SHA256": "2b3c9ddd3d5d112f5d6dfac947c0ab5464ccb57d70850bc3c50c1623b96738d8",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-065.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-065.png",
+      "原始SHA256": "3e18313e370b5e4cdaea534bc9d38a3d6ca619361c73989e1b0a1b7068aa37bd",
+      "当前SHA256": "3e18313e370b5e4cdaea534bc9d38a3d6ca619361c73989e1b0a1b7068aa37bd",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-066.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-066.png",
+      "原始SHA256": "712dbeff4ac5ae0daaea994f4a5732901023bf913bc14f8fdf8b42287eed1966",
+      "当前SHA256": "712dbeff4ac5ae0daaea994f4a5732901023bf913bc14f8fdf8b42287eed1966",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-067.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-067.png",
+      "原始SHA256": "5d9ac438b7ecba7fe74df0ce44000d25ea45c67e09848c22ed2062265eb42eff",
+      "当前SHA256": "5d9ac438b7ecba7fe74df0ce44000d25ea45c67e09848c22ed2062265eb42eff",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-068.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-068.png",
+      "原始SHA256": "37822f9c965f70901f99fd957246cf7be38339a871a51e6f90d4e9278c20e02f",
+      "当前SHA256": "37822f9c965f70901f99fd957246cf7be38339a871a51e6f90d4e9278c20e02f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-069.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-069.png",
+      "原始SHA256": "e418774a4156645978de0a5ef37340be491fe79e342ecc88179aa54c3ecfdbe5",
+      "当前SHA256": "e418774a4156645978de0a5ef37340be491fe79e342ecc88179aa54c3ecfdbe5",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-070.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-070.png",
+      "原始SHA256": "6fd7bb37aac391f1c36102fb56a500ab6c5552e4410df67374c3ce35bad7838e",
+      "当前SHA256": "6fd7bb37aac391f1c36102fb56a500ab6c5552e4410df67374c3ce35bad7838e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-071.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-071.png",
+      "原始SHA256": "fb98340e12eef046b245c4eb0e3a96a82118ffdf69c746402f5efe20f5cd59e9",
+      "当前SHA256": "fb98340e12eef046b245c4eb0e3a96a82118ffdf69c746402f5efe20f5cd59e9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-072.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-072.png",
+      "原始SHA256": "5dc88e4cbdce86fecf1c4fb68bf83a498e57e2bb7c42e4cae52ae45e696bfcd0",
+      "当前SHA256": "5dc88e4cbdce86fecf1c4fb68bf83a498e57e2bb7c42e4cae52ae45e696bfcd0",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-073.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-073.png",
+      "原始SHA256": "cd4178f22c73671b8690d06b83d4a743035a6c4f237c8dd2e8817915a53ffbe2",
+      "当前SHA256": "cd4178f22c73671b8690d06b83d4a743035a6c4f237c8dd2e8817915a53ffbe2",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-074.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-074.png",
+      "原始SHA256": "bc674a1cfc84611cde3bbf6a9fd7791e1b8e45dfeb83ab632db2dc8103e83c52",
+      "当前SHA256": "bc674a1cfc84611cde3bbf6a9fd7791e1b8e45dfeb83ab632db2dc8103e83c52",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-075.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-075.png",
+      "原始SHA256": "c749f5eaf70bd039e56b46c5c80e60bac1a59e99a83fb4b3122887c41d64e991",
+      "当前SHA256": "c749f5eaf70bd039e56b46c5c80e60bac1a59e99a83fb4b3122887c41d64e991",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-076.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-076.png",
+      "原始SHA256": "84bb30d77b34e499f3dcb7ad43281287a861831bf3ab528712ca14d7edbdbdda",
+      "当前SHA256": "84bb30d77b34e499f3dcb7ad43281287a861831bf3ab528712ca14d7edbdbdda",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-077.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-077.png",
+      "原始SHA256": "00ebdf7e6473991675e01ddc7aee45ca7c29dcbf806bee64eef067bbbf771448",
+      "当前SHA256": "00ebdf7e6473991675e01ddc7aee45ca7c29dcbf806bee64eef067bbbf771448",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-078.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-078.png",
+      "原始SHA256": "ff15e71393b6bd7ce262b4bdaddfd504c8fcb81874221e7a5a277b145320c201",
+      "当前SHA256": "ff15e71393b6bd7ce262b4bdaddfd504c8fcb81874221e7a5a277b145320c201",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-079.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-079.png",
+      "原始SHA256": "dc5d30d3462394dffc06e9b917fe2d4de4b9695843ec00960687ede5691e6222",
+      "当前SHA256": "dc5d30d3462394dffc06e9b917fe2d4de4b9695843ec00960687ede5691e6222",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-080.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-080.png",
+      "原始SHA256": "dd25d6b9f816fbf0ad5a8717487b0192ad03a969a7bacc87478f20beaaa7c6f7",
+      "当前SHA256": "dd25d6b9f816fbf0ad5a8717487b0192ad03a969a7bacc87478f20beaaa7c6f7",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-081.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-081.png",
+      "原始SHA256": "bccc3b77f9c7f4a618c16f26b948cce72306aac6622abe58bfc4e28ff65aceba",
+      "当前SHA256": "bccc3b77f9c7f4a618c16f26b948cce72306aac6622abe58bfc4e28ff65aceba",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-082.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-082.png",
+      "原始SHA256": "39f6bb5649f1c23f9134221c422997173e89ca10acf6f031d376aacb287d99c6",
+      "当前SHA256": "39f6bb5649f1c23f9134221c422997173e89ca10acf6f031d376aacb287d99c6",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-083.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-083.png",
+      "原始SHA256": "99923eef8d2b570a19d0be41350810568ca897fe761b080af260f6ad1e4d3e16",
+      "当前SHA256": "99923eef8d2b570a19d0be41350810568ca897fe761b080af260f6ad1e4d3e16",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-084.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-084.png",
+      "原始SHA256": "4e6f1867a87db4bf8c01467d2668b5a877299a5f7f23bcfeb154e64b09fdf34d",
+      "当前SHA256": "4e6f1867a87db4bf8c01467d2668b5a877299a5f7f23bcfeb154e64b09fdf34d",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-085.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-085.png",
+      "原始SHA256": "fecc96a739256ffa8cfb8b1fec93d4e55d5bd7d35e888e4ae9efaea0b8712f4b",
+      "当前SHA256": "fecc96a739256ffa8cfb8b1fec93d4e55d5bd7d35e888e4ae9efaea0b8712f4b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-086.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-086.png",
+      "原始SHA256": "d95b93526968e8e08e9a2f31e9c05c8086002dffdaf54f6b7e562a2f3c3712f6",
+      "当前SHA256": "d95b93526968e8e08e9a2f31e9c05c8086002dffdaf54f6b7e562a2f3c3712f6",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-087.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-087.png",
+      "原始SHA256": "d11301ef775d5f49ca41daa4b9c97fa6a67de440719a92d23a06cddc00b4792a",
+      "当前SHA256": "d11301ef775d5f49ca41daa4b9c97fa6a67de440719a92d23a06cddc00b4792a",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-088.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-088.png",
+      "原始SHA256": "9de1901ab3a222ad9860a535f35974605580d6efed7a8716cecce83198c69320",
+      "当前SHA256": "9de1901ab3a222ad9860a535f35974605580d6efed7a8716cecce83198c69320",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-089.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-089.png",
+      "原始SHA256": "8e4d7dacd27fe47a6c244a9c3aac892219c51b1c14a7f600ba6757f0d7d6d7b5",
+      "当前SHA256": "8e4d7dacd27fe47a6c244a9c3aac892219c51b1c14a7f600ba6757f0d7d6d7b5",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-090.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-090.png",
+      "原始SHA256": "cba01bc341ddc8fd8e275a8957552516be3e558f0eed207c505e3119e7800b38",
+      "当前SHA256": "cba01bc341ddc8fd8e275a8957552516be3e558f0eed207c505e3119e7800b38",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-091.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-091.png",
+      "原始SHA256": "db18d2acd8d8d02cee52ffdfd5051a76d039bd087edf8aa82541b613860341f4",
+      "当前SHA256": "db18d2acd8d8d02cee52ffdfd5051a76d039bd087edf8aa82541b613860341f4",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-092.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-092.png",
+      "原始SHA256": "113a0d4b288b297515d26996ddcd2196495ec357853a52c5abe9d6ffe0bca63d",
+      "当前SHA256": "113a0d4b288b297515d26996ddcd2196495ec357853a52c5abe9d6ffe0bca63d",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-093.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-093.png",
+      "原始SHA256": "3b4664eb1135e4d00d109879ac1836e30f12207d07d5d6df2deb8a001e8da4fb",
+      "当前SHA256": "3b4664eb1135e4d00d109879ac1836e30f12207d07d5d6df2deb8a001e8da4fb",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-094.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-094.png",
+      "原始SHA256": "64d26d9d03fc90c69a00ea158f5b1ee95b9c268b1524e87a753e4d352787d664",
+      "当前SHA256": "64d26d9d03fc90c69a00ea158f5b1ee95b9c268b1524e87a753e4d352787d664",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-095.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-095.png",
+      "原始SHA256": "16de7ba694e48666bbc549b8e979217bca3e67d667dd87150f83e8d694d1bb61",
+      "当前SHA256": "16de7ba694e48666bbc549b8e979217bca3e67d667dd87150f83e8d694d1bb61",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-096.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-096.png",
+      "原始SHA256": "4e5ae808468bd89a2d5c48b76659690c65afd28f4f63fbad8c7f361a0dce4d80",
+      "当前SHA256": "4e5ae808468bd89a2d5c48b76659690c65afd28f4f63fbad8c7f361a0dce4d80",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-097.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-097.png",
+      "原始SHA256": "4492dca98a3163a29893a0a26429867924be9c1e6f0036c2edab53c83957d2da",
+      "当前SHA256": "4492dca98a3163a29893a0a26429867924be9c1e6f0036c2edab53c83957d2da",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-098.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-098.png",
+      "原始SHA256": "4bab24d909cbb662f84d72312778b73b49bf1aa163990f70ec41674cb1ad5192",
+      "当前SHA256": "4bab24d909cbb662f84d72312778b73b49bf1aa163990f70ec41674cb1ad5192",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-099.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-099.png",
+      "原始SHA256": "dfedc459971ac0c5eb2d8fc9e4f0964aa6270182d21babc75dbcf29445634cf3",
+      "当前SHA256": "dfedc459971ac0c5eb2d8fc9e4f0964aa6270182d21babc75dbcf29445634cf3",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/norain-100.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\清晰图\\norain-100.png",
+      "原始SHA256": "784a91b46ebeae484223cd38678398d8f7b985016fc5100abef93bcfe4e22f86",
+      "当前SHA256": "784a91b46ebeae484223cd38678398d8f7b985016fc5100abef93bcfe4e22f86",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-001.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-001.png",
+      "原始SHA256": "2253724d1f0376540ff8dbc2aa62f7b2c9ef77f3ae15c2954e5b2a72333fee4f",
+      "当前SHA256": "2253724d1f0376540ff8dbc2aa62f7b2c9ef77f3ae15c2954e5b2a72333fee4f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-002.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-002.png",
+      "原始SHA256": "0f9379aeeacd224668c31ac947b9b8ea304b60f8ca2f9f79ab4a04d0bc322025",
+      "当前SHA256": "0f9379aeeacd224668c31ac947b9b8ea304b60f8ca2f9f79ab4a04d0bc322025",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-003.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-003.png",
+      "原始SHA256": "0967b696b692f3fe87855d352dbfcfca2d359e40791c8678ef05a8ac03c178e8",
+      "当前SHA256": "0967b696b692f3fe87855d352dbfcfca2d359e40791c8678ef05a8ac03c178e8",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-004.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-004.png",
+      "原始SHA256": "ef51336ac25b96dfa89de0655148675c82d49098951b79d0c4e3731f5c49cd57",
+      "当前SHA256": "ef51336ac25b96dfa89de0655148675c82d49098951b79d0c4e3731f5c49cd57",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-005.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-005.png",
+      "原始SHA256": "617864f8c14ee787cabf2bce94a859609f154551c829ccb70826363df7c8998d",
+      "当前SHA256": "617864f8c14ee787cabf2bce94a859609f154551c829ccb70826363df7c8998d",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-006.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-006.png",
+      "原始SHA256": "dc7228d80015d728e64f42d9d8f122ae020f90d833a3c5b84aa367995831ed81",
+      "当前SHA256": "dc7228d80015d728e64f42d9d8f122ae020f90d833a3c5b84aa367995831ed81",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-007.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-007.png",
+      "原始SHA256": "da7040306299159f9a08f9b5dbbc217f4a164b4f1c59d03fb000743e4aeb0d92",
+      "当前SHA256": "da7040306299159f9a08f9b5dbbc217f4a164b4f1c59d03fb000743e4aeb0d92",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-008.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-008.png",
+      "原始SHA256": "b16950cef852124b72347e222b96275cbb9d8f63203546a1a91cfdb5a1b68e32",
+      "当前SHA256": "b16950cef852124b72347e222b96275cbb9d8f63203546a1a91cfdb5a1b68e32",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-009.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-009.png",
+      "原始SHA256": "8b968a56ac230cc653f913c057fd9113bb9f5a99b07a8dc3b6f5992f10ccad98",
+      "当前SHA256": "8b968a56ac230cc653f913c057fd9113bb9f5a99b07a8dc3b6f5992f10ccad98",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-010.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-010.png",
+      "原始SHA256": "99475d57a3b6f65db3bcd3168433c91a32f26754ae85fde74d14f1355d4544c9",
+      "当前SHA256": "99475d57a3b6f65db3bcd3168433c91a32f26754ae85fde74d14f1355d4544c9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-011.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-011.png",
+      "原始SHA256": "6839d14243d01f0d5f5927a4c3fb7271dd9db859d14fe936fa92492c5e08c799",
+      "当前SHA256": "6839d14243d01f0d5f5927a4c3fb7271dd9db859d14fe936fa92492c5e08c799",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-012.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-012.png",
+      "原始SHA256": "8ec1f677c8503d1b6e9049b3bc28755cafef39a8505acf18bd6d91dd08f4567f",
+      "当前SHA256": "8ec1f677c8503d1b6e9049b3bc28755cafef39a8505acf18bd6d91dd08f4567f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-013.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-013.png",
+      "原始SHA256": "047e45eabc7d821e66d82494e36e2e23b77b67d2c9e95fbacca470204b961645",
+      "当前SHA256": "047e45eabc7d821e66d82494e36e2e23b77b67d2c9e95fbacca470204b961645",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-014.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-014.png",
+      "原始SHA256": "6ddda2b5788c5151a35aa794e5c528bfb16c1b1643115296b90d34ee062a8f45",
+      "当前SHA256": "6ddda2b5788c5151a35aa794e5c528bfb16c1b1643115296b90d34ee062a8f45",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-015.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-015.png",
+      "原始SHA256": "60f1b11b6f3b08f0aa9adf9f077d1a942d52c73ae650ecd24e3d730077fef93b",
+      "当前SHA256": "60f1b11b6f3b08f0aa9adf9f077d1a942d52c73ae650ecd24e3d730077fef93b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-016.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-016.png",
+      "原始SHA256": "e5ecafe6c61406ae68a8967d5e713f2a2c3bfd2187db34a47bfe0b4b00abdc0f",
+      "当前SHA256": "e5ecafe6c61406ae68a8967d5e713f2a2c3bfd2187db34a47bfe0b4b00abdc0f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-017.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-017.png",
+      "原始SHA256": "827057f94406c0964651d08a5faa1426099b468f4ec1052c3a06c1207a1c03fd",
+      "当前SHA256": "827057f94406c0964651d08a5faa1426099b468f4ec1052c3a06c1207a1c03fd",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-018.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-018.png",
+      "原始SHA256": "ee7f79395121d00325434cc1975b8bdd360057ad391cb0ff9936682e2985149a",
+      "当前SHA256": "ee7f79395121d00325434cc1975b8bdd360057ad391cb0ff9936682e2985149a",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-019.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-019.png",
+      "原始SHA256": "805f62577fe1e0d3fad41348fef1135bca0a2071b6cf61dcf004bdd8743b1ee3",
+      "当前SHA256": "805f62577fe1e0d3fad41348fef1135bca0a2071b6cf61dcf004bdd8743b1ee3",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-020.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-020.png",
+      "原始SHA256": "bd3154e7ad5ec043dcd5320c8248f5a7b86e1db22fe4766e49e0523f24a7baea",
+      "当前SHA256": "bd3154e7ad5ec043dcd5320c8248f5a7b86e1db22fe4766e49e0523f24a7baea",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-021.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-021.png",
+      "原始SHA256": "70d50dcced96037a1004a2cf5b17ab27f8a105a3c3ef158f47eda06094da5e78",
+      "当前SHA256": "70d50dcced96037a1004a2cf5b17ab27f8a105a3c3ef158f47eda06094da5e78",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-022.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-022.png",
+      "原始SHA256": "d3fdfec2269abee924a589739b44fb05c98d89bb36163df9af1756955f618790",
+      "当前SHA256": "d3fdfec2269abee924a589739b44fb05c98d89bb36163df9af1756955f618790",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-023.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-023.png",
+      "原始SHA256": "c10286fffaefc32fa53445f47af6cb43c65e90242ce2f659c10f8f0edf02feb2",
+      "当前SHA256": "c10286fffaefc32fa53445f47af6cb43c65e90242ce2f659c10f8f0edf02feb2",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-024.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-024.png",
+      "原始SHA256": "8576a3cff9596d9aa30c53b52326565634e8e616892d6400d36e13fbf529e5e2",
+      "当前SHA256": "8576a3cff9596d9aa30c53b52326565634e8e616892d6400d36e13fbf529e5e2",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-025.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-025.png",
+      "原始SHA256": "b87ecab50f4d67ad84c6467d4f8c8633ad4511ce8e0f28c48679ccaafb60f4d3",
+      "当前SHA256": "b87ecab50f4d67ad84c6467d4f8c8633ad4511ce8e0f28c48679ccaafb60f4d3",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-026.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-026.png",
+      "原始SHA256": "d1dccb707d00e1014c760e79f192262fce4f0738f6f427c34dff664081cadfd2",
+      "当前SHA256": "d1dccb707d00e1014c760e79f192262fce4f0738f6f427c34dff664081cadfd2",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-027.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-027.png",
+      "原始SHA256": "1675d8f844a8fae2b649140816e3c8a22c8955cf3c4685dc7daf62f6e8967acd",
+      "当前SHA256": "1675d8f844a8fae2b649140816e3c8a22c8955cf3c4685dc7daf62f6e8967acd",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-028.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-028.png",
+      "原始SHA256": "c529f77770c7b4c9248be0adfc92389cd650c9fe0f39868d6618e2403010f951",
+      "当前SHA256": "c529f77770c7b4c9248be0adfc92389cd650c9fe0f39868d6618e2403010f951",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-029.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-029.png",
+      "原始SHA256": "32b74acb76855f1184795d5884f5671cf1ad7a0723ed34bdc1a60d019a61a0dd",
+      "当前SHA256": "32b74acb76855f1184795d5884f5671cf1ad7a0723ed34bdc1a60d019a61a0dd",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-030.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-030.png",
+      "原始SHA256": "f990d3eedd4a2a355605b0f132739ebc2a5f4297bf01b68a57f3fb946ca34268",
+      "当前SHA256": "f990d3eedd4a2a355605b0f132739ebc2a5f4297bf01b68a57f3fb946ca34268",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-031.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-031.png",
+      "原始SHA256": "cac1f111671423c1eb3c115d8e946123efef623150cefd55cb3bf1230987ad30",
+      "当前SHA256": "cac1f111671423c1eb3c115d8e946123efef623150cefd55cb3bf1230987ad30",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-032.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-032.png",
+      "原始SHA256": "98fd9a74a8d81c661a07ef47182a22daf5e1b4f316347cd91a54752931ad2dcb",
+      "当前SHA256": "98fd9a74a8d81c661a07ef47182a22daf5e1b4f316347cd91a54752931ad2dcb",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-033.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-033.png",
+      "原始SHA256": "8d8ab483fad0a102c824a762c5097f7f49090ac0bc39c50fd2bf6ac7a1e82f15",
+      "当前SHA256": "8d8ab483fad0a102c824a762c5097f7f49090ac0bc39c50fd2bf6ac7a1e82f15",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-034.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-034.png",
+      "原始SHA256": "544dcbe633e9aba54a7591389584f4fd17271cc0eba8bf848451594bf91e41c0",
+      "当前SHA256": "544dcbe633e9aba54a7591389584f4fd17271cc0eba8bf848451594bf91e41c0",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-035.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-035.png",
+      "原始SHA256": "6fa9ea8222375480d59d0ec25ec8b98b8657918248c6a6c45d2b62d78e4f1fc5",
+      "当前SHA256": "6fa9ea8222375480d59d0ec25ec8b98b8657918248c6a6c45d2b62d78e4f1fc5",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-036.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-036.png",
+      "原始SHA256": "01f382af31e8da9dcb30494a931ec5f422d0f61ecde04de320768144aed22ef3",
+      "当前SHA256": "01f382af31e8da9dcb30494a931ec5f422d0f61ecde04de320768144aed22ef3",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-037.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-037.png",
+      "原始SHA256": "54faf600db5490041a9c9d5e00a82d2b4b44b1c03ed38e3f6a64e61606ec6482",
+      "当前SHA256": "54faf600db5490041a9c9d5e00a82d2b4b44b1c03ed38e3f6a64e61606ec6482",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-038.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-038.png",
+      "原始SHA256": "bbbdaf8ed460e90893abbe03722d530c0336bef0608d17a8c8a8223ae2fb556b",
+      "当前SHA256": "bbbdaf8ed460e90893abbe03722d530c0336bef0608d17a8c8a8223ae2fb556b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-039.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-039.png",
+      "原始SHA256": "075e41cb36e669858e5ae21356b1fcbeefc4618bf6c6e33264c2aca87d93b04e",
+      "当前SHA256": "075e41cb36e669858e5ae21356b1fcbeefc4618bf6c6e33264c2aca87d93b04e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-040.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-040.png",
+      "原始SHA256": "3fa35f7a4029f8055d51f6bbd63a79042766258649d640e66f04e7110ee1ac85",
+      "当前SHA256": "3fa35f7a4029f8055d51f6bbd63a79042766258649d640e66f04e7110ee1ac85",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-041.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-041.png",
+      "原始SHA256": "094522d8f626badafd484cb78bb4d580080aa6c6fd3191045eb929fb909cec53",
+      "当前SHA256": "094522d8f626badafd484cb78bb4d580080aa6c6fd3191045eb929fb909cec53",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-042.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-042.png",
+      "原始SHA256": "0db1f78248d555e2d8d0db4c3495235d09a1fa17cb9a153aea2f8767e869ccbc",
+      "当前SHA256": "0db1f78248d555e2d8d0db4c3495235d09a1fa17cb9a153aea2f8767e869ccbc",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-043.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-043.png",
+      "原始SHA256": "4fc9d21efc7b886f829f7d108bbeec6f2b380554d0b2220f7ad5cf119e1cd99e",
+      "当前SHA256": "4fc9d21efc7b886f829f7d108bbeec6f2b380554d0b2220f7ad5cf119e1cd99e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-044.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-044.png",
+      "原始SHA256": "c47d564838f612487358d069cad364abb9666cf41bd12bb30d03b2e054dbb168",
+      "当前SHA256": "c47d564838f612487358d069cad364abb9666cf41bd12bb30d03b2e054dbb168",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-045.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-045.png",
+      "原始SHA256": "8a59cea681aac75d2919dc12b9238a152b0afb827e64479095a7fb9c199030bc",
+      "当前SHA256": "8a59cea681aac75d2919dc12b9238a152b0afb827e64479095a7fb9c199030bc",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-046.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-046.png",
+      "原始SHA256": "c6946e095a956fb76804ce55126801693c5a947422078c557655b565e86b19b7",
+      "当前SHA256": "c6946e095a956fb76804ce55126801693c5a947422078c557655b565e86b19b7",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-047.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-047.png",
+      "原始SHA256": "7dc02f527459905bd15b0997c4e3423942a1f5b1821d97c94ff012733cf1b31d",
+      "当前SHA256": "7dc02f527459905bd15b0997c4e3423942a1f5b1821d97c94ff012733cf1b31d",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-048.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-048.png",
+      "原始SHA256": "6357cceb2e3f0541bd6db3c7fee460edd0a8dfdab46676dd194d89707a13d6a7",
+      "当前SHA256": "6357cceb2e3f0541bd6db3c7fee460edd0a8dfdab46676dd194d89707a13d6a7",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-049.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-049.png",
+      "原始SHA256": "9488baf0e804d8819d3b4155e10a89a8c758fcc047950a2919005d82b1bdcbd7",
+      "当前SHA256": "9488baf0e804d8819d3b4155e10a89a8c758fcc047950a2919005d82b1bdcbd7",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-050.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-050.png",
+      "原始SHA256": "714868e5677eb368d563f1fd87cc6c73014fc17afc263c28a1b1f8914b714ecd",
+      "当前SHA256": "714868e5677eb368d563f1fd87cc6c73014fc17afc263c28a1b1f8914b714ecd",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-051.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-051.png",
+      "原始SHA256": "1e21321dc68a29725aa3d46bdbb63ff5dd2e196a3dd00758035d27e32396721f",
+      "当前SHA256": "1e21321dc68a29725aa3d46bdbb63ff5dd2e196a3dd00758035d27e32396721f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-052.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-052.png",
+      "原始SHA256": "33156563040597d09f410a5f05541a500af29c4bebaf404cea1b49c57d128fa8",
+      "当前SHA256": "33156563040597d09f410a5f05541a500af29c4bebaf404cea1b49c57d128fa8",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-053.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-053.png",
+      "原始SHA256": "49b074e54611464930533c839eb4f3247522611af4e696e6d28e023d113dcf8e",
+      "当前SHA256": "49b074e54611464930533c839eb4f3247522611af4e696e6d28e023d113dcf8e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-054.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-054.png",
+      "原始SHA256": "3070521f1b76cf24c47af3e77ee4ec9d8390774c2a0bf4c30b5c1b62f3d4ba39",
+      "当前SHA256": "3070521f1b76cf24c47af3e77ee4ec9d8390774c2a0bf4c30b5c1b62f3d4ba39",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-055.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-055.png",
+      "原始SHA256": "46c83a22d672079b187bd8e6bb57c848015c431a0efa8f39a6de8cbcde8d8c88",
+      "当前SHA256": "46c83a22d672079b187bd8e6bb57c848015c431a0efa8f39a6de8cbcde8d8c88",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-056.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-056.png",
+      "原始SHA256": "1e40b043d5a7bfdcfcbd962cffb9520e17ff7a6d492a852d1570f51098ac24c6",
+      "当前SHA256": "1e40b043d5a7bfdcfcbd962cffb9520e17ff7a6d492a852d1570f51098ac24c6",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-057.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-057.png",
+      "原始SHA256": "77a14aab62a68f5c3e0177071dea7574f8bc4f0b7b519a00cd697dcd37816e23",
+      "当前SHA256": "77a14aab62a68f5c3e0177071dea7574f8bc4f0b7b519a00cd697dcd37816e23",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-058.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-058.png",
+      "原始SHA256": "286287eae1016e4f32e07dadba5d0984993a025c3d1df8a1d338ad97a9ee4763",
+      "当前SHA256": "286287eae1016e4f32e07dadba5d0984993a025c3d1df8a1d338ad97a9ee4763",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-059.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-059.png",
+      "原始SHA256": "df2a4ae253a4549a794362f49f1c5683e5cf4be855a9ffd46e602d374911f826",
+      "当前SHA256": "df2a4ae253a4549a794362f49f1c5683e5cf4be855a9ffd46e602d374911f826",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-060.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-060.png",
+      "原始SHA256": "8455756a728be8f74574585f1427264df0e15530b9bc63e0f2779cc94ff4f8a6",
+      "当前SHA256": "8455756a728be8f74574585f1427264df0e15530b9bc63e0f2779cc94ff4f8a6",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-061.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-061.png",
+      "原始SHA256": "6fad69ada161e89e195c9616211b24629e64ca6b0603d52cf543b6ed69bf220f",
+      "当前SHA256": "6fad69ada161e89e195c9616211b24629e64ca6b0603d52cf543b6ed69bf220f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-062.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-062.png",
+      "原始SHA256": "8ffab47422fd8a7dcbfee40a5c9c044be9a6dc4b1c7df367314f7c6caa265bb6",
+      "当前SHA256": "8ffab47422fd8a7dcbfee40a5c9c044be9a6dc4b1c7df367314f7c6caa265bb6",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-063.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-063.png",
+      "原始SHA256": "0f8748675511a8ab9a5951c604c7bdff0ad464891d2e2ec79cbf84ffd1f7c7cb",
+      "当前SHA256": "0f8748675511a8ab9a5951c604c7bdff0ad464891d2e2ec79cbf84ffd1f7c7cb",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-064.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-064.png",
+      "原始SHA256": "517e6fdd04a13ccc45363fc5568ed27bc23773929b0a99bd8147fb4dae46ca8b",
+      "当前SHA256": "517e6fdd04a13ccc45363fc5568ed27bc23773929b0a99bd8147fb4dae46ca8b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-065.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-065.png",
+      "原始SHA256": "5a9c5d4531b2d5b15d3188675a1405db5683f9fd6709a36d151ffa984c623dd6",
+      "当前SHA256": "5a9c5d4531b2d5b15d3188675a1405db5683f9fd6709a36d151ffa984c623dd6",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-066.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-066.png",
+      "原始SHA256": "b4df05af3beff0ecb36b864f8b1c2da09ecce659c20f857bc3f3bd7b1ebae6a4",
+      "当前SHA256": "b4df05af3beff0ecb36b864f8b1c2da09ecce659c20f857bc3f3bd7b1ebae6a4",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-067.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-067.png",
+      "原始SHA256": "05201e947d7388408b94877b43f11a0ab24a1f292e796a8370d5a0ff8049e612",
+      "当前SHA256": "05201e947d7388408b94877b43f11a0ab24a1f292e796a8370d5a0ff8049e612",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-068.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-068.png",
+      "原始SHA256": "de0efac0e9a0a442a2105632a5f6398281d9942333f98f54090253c0bdcdf28c",
+      "当前SHA256": "de0efac0e9a0a442a2105632a5f6398281d9942333f98f54090253c0bdcdf28c",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-069.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-069.png",
+      "原始SHA256": "06d6e80b8e74fa5691b4db7ca4f958ed2b774feccbb3f8604b1b0031b8e1c898",
+      "当前SHA256": "06d6e80b8e74fa5691b4db7ca4f958ed2b774feccbb3f8604b1b0031b8e1c898",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-070.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-070.png",
+      "原始SHA256": "82e89f34e940ee7b346e008d0867e24d06dc9cc625c2edc01b6e8df303f41954",
+      "当前SHA256": "82e89f34e940ee7b346e008d0867e24d06dc9cc625c2edc01b6e8df303f41954",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-071.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-071.png",
+      "原始SHA256": "c9c5fd090333830efb26f93af5461c5df230ddfe1fc80d6be8dbacb1b4367d6e",
+      "当前SHA256": "c9c5fd090333830efb26f93af5461c5df230ddfe1fc80d6be8dbacb1b4367d6e",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-072.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-072.png",
+      "原始SHA256": "07ad9c22c698d1fca11edb19a2371d247e755f94f1c8e81a10dce319549716f0",
+      "当前SHA256": "07ad9c22c698d1fca11edb19a2371d247e755f94f1c8e81a10dce319549716f0",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-073.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-073.png",
+      "原始SHA256": "bfea3a85c340b6accfd357bacc963aeed3cf4116a62eb161ba86544e34dcd80b",
+      "当前SHA256": "bfea3a85c340b6accfd357bacc963aeed3cf4116a62eb161ba86544e34dcd80b",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-074.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-074.png",
+      "原始SHA256": "d322791ad4ca2c6bfb344c71a31d05d9b48af2e5173dcc6afde55b7231a9d3bb",
+      "当前SHA256": "d322791ad4ca2c6bfb344c71a31d05d9b48af2e5173dcc6afde55b7231a9d3bb",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-075.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-075.png",
+      "原始SHA256": "f5c9c2962977bd3be3f913f10649d0b364982ca772b157960ef5b88014ad89d2",
+      "当前SHA256": "f5c9c2962977bd3be3f913f10649d0b364982ca772b157960ef5b88014ad89d2",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-076.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-076.png",
+      "原始SHA256": "b7d8a914481d1d77c434754321970e2ea1346363ddad420c039aa0c76a6a6956",
+      "当前SHA256": "b7d8a914481d1d77c434754321970e2ea1346363ddad420c039aa0c76a6a6956",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-077.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-077.png",
+      "原始SHA256": "19b5535af396b7f3a97e8fd376a83c045fb7f07461e6b0b35fbfee82b4652fba",
+      "当前SHA256": "19b5535af396b7f3a97e8fd376a83c045fb7f07461e6b0b35fbfee82b4652fba",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-078.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-078.png",
+      "原始SHA256": "760aa0e0acf2d1c9391543e51fd6f897111986ebf77e8106174bf18b1836d549",
+      "当前SHA256": "760aa0e0acf2d1c9391543e51fd6f897111986ebf77e8106174bf18b1836d549",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-079.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-079.png",
+      "原始SHA256": "bd01d2e388460cbf5e8eaa9341c43f7abc9c56d389f7f8a54828d57cefd8d721",
+      "当前SHA256": "bd01d2e388460cbf5e8eaa9341c43f7abc9c56d389f7f8a54828d57cefd8d721",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-080.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-080.png",
+      "原始SHA256": "f70c07879dc65599bd31aa5e785e88a8b407c9c71683e37bae06c18c90e89819",
+      "当前SHA256": "f70c07879dc65599bd31aa5e785e88a8b407c9c71683e37bae06c18c90e89819",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-081.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-081.png",
+      "原始SHA256": "5bb8aed26206f70776f30df74344b32a03ef87e9bfa99ad9c8537c0d1c4477ae",
+      "当前SHA256": "5bb8aed26206f70776f30df74344b32a03ef87e9bfa99ad9c8537c0d1c4477ae",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-082.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-082.png",
+      "原始SHA256": "11fb52a5283990597f9ba275eee2c7d73472027f277933e6891b98874bc6e78c",
+      "当前SHA256": "11fb52a5283990597f9ba275eee2c7d73472027f277933e6891b98874bc6e78c",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-083.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-083.png",
+      "原始SHA256": "abd2b551dea31939408c33dda07d7343eea691fca77dd82e4cb881eb1a23895c",
+      "当前SHA256": "abd2b551dea31939408c33dda07d7343eea691fca77dd82e4cb881eb1a23895c",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-084.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-084.png",
+      "原始SHA256": "4b63f683b34d2685dd56ca72ff6896ece6d5d4e6d8ccbed3276d976c670c4321",
+      "当前SHA256": "4b63f683b34d2685dd56ca72ff6896ece6d5d4e6d8ccbed3276d976c670c4321",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-085.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-085.png",
+      "原始SHA256": "29dd2eef72d16f8090c04ed1404918884ac9025d4b3efbf430cf9a060fd767e9",
+      "当前SHA256": "29dd2eef72d16f8090c04ed1404918884ac9025d4b3efbf430cf9a060fd767e9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-086.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-086.png",
+      "原始SHA256": "73f5b2966e0d6555f1eaa266419f04e68c5dad3e14afc97ef1259417d45476c3",
+      "当前SHA256": "73f5b2966e0d6555f1eaa266419f04e68c5dad3e14afc97ef1259417d45476c3",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-087.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-087.png",
+      "原始SHA256": "4a2b8680275bdb045e4a96b800a0bbdf2bb0239c5e4d74fd2d4fa90e642f5e66",
+      "当前SHA256": "4a2b8680275bdb045e4a96b800a0bbdf2bb0239c5e4d74fd2d4fa90e642f5e66",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-088.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-088.png",
+      "原始SHA256": "7462133cddc4965d2c02d37b2f27c3c6c146da426be3a02e68f0effc9d9a7143",
+      "当前SHA256": "7462133cddc4965d2c02d37b2f27c3c6c146da426be3a02e68f0effc9d9a7143",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-089.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-089.png",
+      "原始SHA256": "cf0ffff146b99493c0a3501154bbfeb0b22bfc85c7952b9593d42d1808b4d5e1",
+      "当前SHA256": "cf0ffff146b99493c0a3501154bbfeb0b22bfc85c7952b9593d42d1808b4d5e1",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-090.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-090.png",
+      "原始SHA256": "7295da4f8e7de41f13b70141f1c16e242ad92029358351a76011f50c1442fe06",
+      "当前SHA256": "7295da4f8e7de41f13b70141f1c16e242ad92029358351a76011f50c1442fe06",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-091.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-091.png",
+      "原始SHA256": "7258b08045e0c650eeb14ada8f68686cea66a6ad48c092b0acbbcf89198fb62f",
+      "当前SHA256": "7258b08045e0c650eeb14ada8f68686cea66a6ad48c092b0acbbcf89198fb62f",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-092.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-092.png",
+      "原始SHA256": "1f052618acb53f25d556348f92eefb9391bd0310da8bf23deee1cfa64a071012",
+      "当前SHA256": "1f052618acb53f25d556348f92eefb9391bd0310da8bf23deee1cfa64a071012",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-093.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-093.png",
+      "原始SHA256": "51c5b89a07593a06fd48778d4774c2e2b92f003f90c76d7d13ce99515e13d91c",
+      "当前SHA256": "51c5b89a07593a06fd48778d4774c2e2b92f003f90c76d7d13ce99515e13d91c",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-094.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-094.png",
+      "原始SHA256": "5cbcc810fc1168617b244d4052e7a91b612983b7c1ead60470e6c5f1a671c73a",
+      "当前SHA256": "5cbcc810fc1168617b244d4052e7a91b612983b7c1ead60470e6c5f1a671c73a",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-095.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-095.png",
+      "原始SHA256": "043db28fd97a954975084b73647bf5b3bde057595b5475be80f5d2d8916f0d94",
+      "当前SHA256": "043db28fd97a954975084b73647bf5b3bde057595b5475be80f5d2d8916f0d94",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-096.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-096.png",
+      "原始SHA256": "4477ac0f43d5a909738dc18ad14d779ddbfb8742e59ff742d3a0f7fa95f65675",
+      "当前SHA256": "4477ac0f43d5a909738dc18ad14d779ddbfb8742e59ff742d3a0f7fa95f65675",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-097.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-097.png",
+      "原始SHA256": "9a37252c9b65d2aa93123ad7925376280f94459066ebee8f7a5e030e30614425",
+      "当前SHA256": "9a37252c9b65d2aa93123ad7925376280f94459066ebee8f7a5e030e30614425",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-098.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-098.png",
+      "原始SHA256": "5995d0b290eef90538f7f39f4092886424076cce8c6aaccdcd7ea511cb9b9319",
+      "当前SHA256": "5995d0b290eef90538f7f39f4092886424076cce8c6aaccdcd7ea511cb9b9319",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-099.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-099.png",
+      "原始SHA256": "6c2c7121740c73ff1c05f80ba95b3f475dfc8b26701f2f9074507b2aa3ae53c9",
+      "当前SHA256": "6c2c7121740c73ff1c05f80ba95b3f475dfc8b26701f2f9074507b2aa3ae53c9",
+      "字节一致": true
+    },
+    {
+      "压缩包条目": "Rain100L/rainy/rain-100.png",
+      "本地文件": "E:\\图像复原实验资源\\实验数据\\去雨\\测试\\退化图\\rain-100.png",
+      "原始SHA256": "dd03b97410c4eb74afc3dc5307f07d4be64374e3ac9e047d2eff1619464e22d9",
+      "当前SHA256": "dd03b97410c4eb74afc3dc5307f07d4be64374e3ac9e047d2eff1619464e22d9",
+      "字节一致": true
+    }
+  ]
+}

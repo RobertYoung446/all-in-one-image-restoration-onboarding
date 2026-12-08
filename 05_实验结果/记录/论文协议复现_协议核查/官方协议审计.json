@@ -1,0 +1,102 @@
+{
+  "核查日期": "2026-10-12",
+  "上游提交": "106159ab809101f2e25b6714195cd6fa9a938d36",
+  "协议": [
+    {
+      "事项": "去噪随机种子及连续顺序",
+      "官方": "np.random.seed(0)仅执行一次；sigma15、25、50连续消费NumPy全局随机流",
+      "证据": "test.py:116,169-178；utils/dataset_utils.py:195-209",
+      "旧适配": "每种sigma独立RandomState(0)",
+      "影响": "sigma25/50输入噪声变化；sigma15不受此项影响"
+    },
+    {
+      "事项": "文件顺序",
+      "官方": "os.listdir，不排序",
+      "证据": "utils/dataset_utils.py:190-191,261-268",
+      "旧适配": "sorted",
+      "本机实测": "三个测试目录均原始顺序等于sorted，当前不存在实际顺序差异；应固化顺序清单"
+    },
+    {
+      "事项": "RGB与裁剪",
+      "官方": "Pillow.convert(RGB)，裁剪上下左右余数到16倍数，余数为奇数时后侧多裁1",
+      "证据": "utils/dataset_utils.py:204,289,292；utils/image_utils.py:59-64",
+      "旧适配": "相同"
+    },
+    {
+      "事项": "噪声",
+      "官方": "np.random.randn全尺寸RGB；uint8图加sigma倍float64噪声→clip0..255→astype(uint8)",
+      "证据": "utils/dataset_utils.py:194-198",
+      "旧适配": "公式相同；随机流重置有差异"
+    },
+    {
+      "事项": "模型与权重",
+      "官方": "PromptIR(decoder=True)，Lightning load_from_checkpoint，eval；每图batch1",
+      "证据": "test.py:22,57,83,140-141；ckpt/README.md:1",
+      "旧适配": "完整同结构；state_dict去net.后strict=True；参数35592263"
+    },
+    {
+      "事项": "PSNR",
+      "官方": "clamp[0,1]的float32 RGB；data_range=1；逐图分数算术均值；不额外剃边、不Y转换、不PNG量化",
+      "证据": "utils/val_utils.py:50-66；test.py:67-70,92-94",
+      "旧适配": "相同"
+    },
+    {
+      "事项": "SSIM",
+      "官方": "skimage 0.19.3，multichannel=True，默认7×7均匀窗、K1=.01、K2=.03、样本协方差",
+      "证据": "env.yml:217；utils/val_utils.py:64",
+      "旧适配": "现代channel_axis=-1；算法参数默认一致；接口变化不足以解释差值"
+    },
+    {
+      "事项": "保存PNG",
+      "官方": "clip(pred*255,0,255).astype(uint8)，截断",
+      "证据": "utils/image_io.py:157-161,375-391",
+      "旧适配": "round后uint8且仅每组前三图",
+      "影响": "量化方式不影响先计算的PSNR/SSIM；全量保存新输出并另存float32以便重算"
+    },
+    {
+      "事项": "雨图GT配对",
+      "官方": "同名input→target",
+      "证据": "utils/dataset_utils.py:272-279",
+      "旧适配": "rain-NNN.png配norain-NNN.png；与原Rain100L.zip所有200图字节一致",
+      "影响": "目录改名是布局适配；没有重编码像素"
+    },
+    {
+      "事项": "雾图GT配对",
+      "官方": "输入文件名首个下划线前编号+.png",
+      "证据": "utils/dataset_utils.py:275-278",
+      "旧适配": "相同"
+    },
+    {
+      "事项": "官方原入口缺陷",
+      "官方": "mode1使用未定义opt；mode2 set_dataset(SOTS_outdoor)与task_dict不符；Windows mkdir -p不兼容、硬编码cuda",
+      "证据": "test.py:53,79,118,160,168；utils/dataset_utils.py:247",
+      "实施": "CPU中文路径适配器按mode3语义重现输入和指标；保留冻结官方源码，不直接修改它以凑分数"
+    }
+  ],
+  "源码SHA256": {
+    "test.py": "1a570c6c1fce21d2bc3fb58634b3dfa9361b7852578ad7f0e7371d991f932a02",
+    "utils/dataset_utils.py": "daa76a95447876ebafc930e171a004a20b89d5935955442de4645f12e3e564db",
+    "utils/val_utils.py": "432ebdca765457b26966c5fa2492126667b4ef6d12a90de00e4ded0875c19702",
+    "utils/image_utils.py": "8c7d68c40d3597ae27bf9deea4a3c492ba6e049724a5b7472727b482f2449c48",
+    "utils/image_io.py": "e4c8954f4f4a904d501e6542cc256495223eae28ec181b5551f74da133477ed7",
+    "env.yml": "daf2ae6e7e224e8b6b0ea7a095735f8ea23a17e31636b531a4e62ca3799255cd",
+    "ckpt/README.md": "561bf0804b4992e47f0b6907c5d4acd8698f783ae38ff67e612eadd61e495340",
+    "README.md": "b6ada50b831af2b5ff7e720e94d3f780c04a1df954a2a93e8ebdb0ec4fa1822e",
+    "INSTALL.md": "fc9a47ef810b9cba227a8dbc358c37fd1ec79abfef00bb761eeaf36860e2a290",
+    "net/model.py": "4eccc5fd5a7311919b30cd5f4c94ce06a13e6673eb74611ffd612a2a021b86ec"
+  },
+  "Rain100L结论": "当前去雨输入及评价实现与官方无已证实差异；37.4396与论文36.37差异不能归因于去噪RNG。需原发布权重/作者勘误或基准版本调查；不得修改评价公式逼近目标。",
+  "新运行必存": [
+    "源代码快照和SHA256",
+    "全部输入/GT路径及文件SHA256/像素SHA256",
+    "固定文件顺序",
+    "每评价噪声uint8输入SHA256",
+    "RNG状态或可重放输入",
+    "权重副本及SHA256",
+    "每图float32输出和PNG",
+    "逐图PSNR/SSIM及耗时",
+    "分组均值/论文对照表",
+    "环境与协议说明",
+    "开始/结束/失败/恢复记录"
+  ]
+}

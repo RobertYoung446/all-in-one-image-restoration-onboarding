@@ -1,0 +1,52 @@
+{
+  "状态": "启动中",
+  "控制令牌": "6311b0d0b844438db4293c5e11a2708d",
+  "进程PID": 12688,
+  "实验编号": "CDD十一类_原始全部提示_从零基础训练",
+  "配置文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\配置\\CDD十一类_原始模型基础训练.json",
+  "实验段名": "CDD十一类基础实验_20261019_190823",
+  "控制目录": "E:\\图像复原实验资源\\CDD十一类基础实验\\控制与进度\\训练控制",
+  "运行状态文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\记录\\CDD十一类_原始全部提示_从零基础训练\\运行状态.json",
+  "开始Unix时间": 1792408103.8036478,
+  "更新Unix时间": 1792408121.3291821,
+  "实际训练步数": null,
+  "断点": null,
+  "暂停请求Unix时间": null,
+  "入口SHA256": "d6ea757f62bff47aa9644b60724f9ad574c3496204033f67ed86ee47d92b7683",
+  "安全保存入口SHA256": "6eea975df271585c2ad96efdfc0de297a32f3ae90f80bfb5e5b45d9e7e46b751",
+  "日志文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行日志\\手动训练\\CDD十一类基础实验_20261019_190823_dc55819c.log",
+  "本段截止Unix时间": null,
+  "控制说明": "只按用户暂停请求安全保存退出；配置总训练步数达到时自然结束",
+  "实际解释器": "E:\\Anaconda3\\envs\\promptir310\\pythonw.exe",
+  "实际参数列表": [
+    "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\手动训练入口.py",
+    "--配置",
+    "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\配置\\CDD十一类_原始模型基础训练.json",
+    "--控制令牌",
+    "6311b0d0b844438db4293c5e11a2708d",
+    "--控制目录",
+    "E:\\图像复原实验资源\\CDD十一类基础实验\\控制与进度\\训练控制",
+    "--实验段名",
+    "CDD十一类基础实验_20261019_190823"
+  ],
+  "类型": "原正式训练学习逻辑 + 有限重试 I/O + 手动安全停止入口",
+  "入口文件": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\手动训练入口.py",
+  "入口快照": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\记录\\CDD十一类_原始全部提示_从零基础训练\\运行入口记录\\手动训练入口_1792408121506310700.py",
+  "安全保存入口快照": "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\记录\\CDD十一类_原始全部提示_从零基础训练\\运行入口记录\\安全保存入口_1792408121506310700.py",
+  "正式训练脚本SHA256": "a27568904442dc9f6cc3c1ff2bc42a9c568ec59f4f5cd68eddbf9a2256970019",
+  "配置SHA256": "148f521cd53f2d110d0ddce88f3c4a45f88951656308e783c0bbc3e5641e2848",
+  "正式模块参数列表": [
+    "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\正式分段训练.py",
+    "--配置",
+    "C:\\Users\\ThinkBook\\Desktop\\AllinOne\\05_实验结果\\配置\\CDD十一类_原始模型基础训练.json",
+    "--实验段名",
+    "CDD十一类基础实验_20261019_190823"
+  ],
+  "替换属性": [
+    "trainer.atomic_json",
+    "trainer.atomic_checkpoint",
+    "trainer.signal"
+  ],
+  "停止方式": "仅调用原正式模块已注册的 signal_stop 闭包，不发硬终止信号",
+  "身份说明": "模型、优化器、RNG、采样、验证与正式断点身份校验沿用原正式模块。"
+}

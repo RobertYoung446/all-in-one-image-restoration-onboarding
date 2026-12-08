@@ -1,0 +1,11 @@
+{
+  "时间": "2026-10-17 11:30:04 +08:00",
+  "快捷方式": "C:\\Users\\ThinkBook\\Desktop\\图像复原训练控制台.lnk",
+  "目标": "E:\\Anaconda3\\envs\\promptir310\\python.exe",
+  "参数": "-u \"C:\\Users\\ThinkBook\\Desktop\\AllinOne\\运行脚本\\中文训练控制台.py\"",
+  "工作目录": "C:\\Users\\ThinkBook\\Desktop\\AllinOne",
+  "目标存在": true,
+  "控制台文件存在": true,
+  "方式": "快捷方式直接调用Python；不经过批处理启动器",
+  "不自动训练": true
+}
